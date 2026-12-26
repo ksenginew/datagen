@@ -1,3 +1,2 @@
-"Series","Payment Type","Posting Date","Company","Mode of Payment","Party Type","Party","Account Paid From","Account Currency (From)","Cheque/Reference No","Account Paid To","Account Currency (To)","Cheque/Reference Date","Paid Amount","Source Exchange Rate","Paid Amount (Company Currency)","Received Amount","Target Exchange Rate","Received Amount (Company Currency)"
-
-
+"ID","Payment Type","Posting Date","Company","Mode of Payment","Party Type","Party","Account Paid From","Account Currency (From)","Cheque/Reference No","Account Paid To","Account Currency (To)","Cheque/Reference Date","Paid Amount","Source Exchange Rate","Paid Amount (Company Currency)","Received Amount","Target Exchange Rate","Received Amount (Company Currency)","Type (Payment References)","Name (Payment References)"
+"ACC-PAY-.YYYY.-","Pay","2026-12-26","Wealth Footwear Industries (Pvt) Ltd","Cash","Supplier","Ceylon PVC & Rubber Straps Co.","Cash - WF","LKR","","Creditors - WF","LKR","2026-12-26",10000.0,1.0,10000.0,10000.0,1.0,10000.0,"Purchase Invoice","ACC-PINV-2026-00001"

@@ -1,1 +1,3 @@
-"Series","Supplier","Company","Status","Date","Currency","Exchange Rate","Item Code (Items)","Quantity (Items)","Stock UOM (Items)","UOM (Items)","UOM Conversion Factor (Items)","Rate (Company Currency) (Items)","Amount (Company Currency) (Items)","Ordered Qty (Items)"
+"ID","Supplier","Company","Status","Date","Currency","Exchange Rate","Item Code (Items)","Quantity (Items)","Stock UOM (Items)","UOM (Items)","UOM Conversion Factor (Items)","Rate (Company Currency) (Items)","Amount (Company Currency) (Items)","Ordered Qty (Items)"
+
+

@@ -1,11 +1,11 @@
 Item Code,Item Name,Item Group,Default Unit of Measure,Maintain Stock,Is Fixed Asset,Asset Category,Allow Sales,Allow Purchase,Standard Selling Rate,Brand,Description,Valuation Rate,Has Batch No,Has Serial No,Include Item In Manufacturing
-RM-RBR-001,Natural Rubber Sheet,Raw Material,Sheet,1,0,,0,1,0,,Natural Rubber Sheet for rubber slipper manufacturing,1650.0,0,0,1
-RM-EVA-002,EVA Foam Sheet 12mm,Raw Material,Sheet,1,0,,0,1,0,,EVA Foam Sheet 12mm for rubber slipper manufacturing,1850.0,0,0,1
-RM-STR-003,PVC Slipper Strap,Raw Material,Piece,1,0,,0,1,0,,PVC Slipper Strap for rubber slipper manufacturing,95.0,0,0,1
-RM-RBS-004,Rubber Strap (Y-Shape),Raw Material,Piece,1,0,,0,1,0,,Rubber Strap (Y-Shape) for rubber slipper manufacturing,110.0,0,0,1
+RM-RBR-001,Natural Rubber Sheet,Raw Material,Unit,1,0,,0,1,0,,Natural Rubber Sheet for rubber slipper manufacturing,1650.0,0,0,1
+RM-EVA-002,EVA Foam Sheet 12mm,Raw Material,Unit,1,0,,0,1,0,,EVA Foam Sheet 12mm for rubber slipper manufacturing,1850.0,0,0,1
+RM-STR-003,PVC Slipper Strap,Raw Material,Unit,1,0,,0,1,0,,PVC Slipper Strap for rubber slipper manufacturing,95.0,0,0,1
+RM-RBS-004,Rubber Strap (Y-Shape),Raw Material,Unit,1,0,,0,1,0,,Rubber Strap (Y-Shape) for rubber slipper manufacturing,110.0,0,0,1
 RM-PIG-005,Rubber Pigment Masterbatch,Raw Material,Kg,1,0,,0,1,0,,Rubber Pigment Masterbatch for rubber slipper manufacturing,1400.0,0,0,1
 RM-ADH-006,Rubber Contact Adhesive,Consumable,Litre,1,0,,0,1,0,,Rubber Contact Adhesive for rubber slipper manufacturing,2200.0,0,0,1
 RM-MLD-007,Silicone Mold Release Spray,Consumable,Unit,1,0,,0,1,0,,Silicone Mold Release Spray for rubber slipper manufacturing,950.0,0,0,0
-RM-LBL-008,Slipper Size Sticker Roll,Consumable,Roll,1,0,,0,1,0,,Slipper Size Sticker Roll for rubber slipper manufacturing,450.0,0,0,0
-RM-TAG-009,Slipper Hang Tag,Consumable,Piece,1,0,,0,1,0,,Slipper Hang Tag for rubber slipper manufacturing,18.0,0,0,0
-RM-PKG-010,Polybag Slipper Packaging,Consumable,Piece,1,0,,0,1,0,,Polybag Slipper Packaging for rubber slipper manufacturing,25.0,0,0,0
+RM-LBL-008,Slipper Size Sticker Roll,Consumable,Unit,1,0,,0,1,0,,Slipper Size Sticker Roll for rubber slipper manufacturing,450.0,0,0,0
+RM-TAG-009,Slipper Hang Tag,Consumable,Unit,1,0,,0,1,0,,Slipper Hang Tag for rubber slipper manufacturing,18.0,0,0,0
+RM-PKG-010,Polybag Slipper Packaging,Consumable,Unit,1,0,,0,1,0,,Polybag Slipper Packaging for rubber slipper manufacturing,25.0,0,0,0

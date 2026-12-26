@@ -1,0 +1,17 @@
+Attribute Name,Numeric Values,Disabled,From Range,Increment,To Range,Attribute Value (Item Attribute Values),Abbreviation (Item Attribute Values)
+Colour,0,0,0.0,0.0,0.0,Black,BLA
+,,,,,,Red,RED
+,,,,,,Blue,BLU
+,,,,,,Orange,ORA
+,,,,,,Cama,CAM
+,,,,,,Maroon,MAR
+,,,,,,Beige,BEI
+,,,,,,White,WHI
+,,,,,,Green,GRE
+,,,,,,Ash,ASH
+,,,,,,Navy,NAV
+,,,,,,Yellow,YEL
+,,,,,,Aqua,AQU
+,,,,,,Pink,PIN
+,,,,,,Purple,PUR
+Size,1,0,1.0,1.0,13.0,,

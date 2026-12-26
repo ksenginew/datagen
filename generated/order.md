@@ -7,4 +7,7 @@
     - supplier quotation (skip series)
     - purchase order (skip series)
     - purchase invoice
-    - purchase entry
+    - payment entry
+- selling
+    - item attribute
+    - item
