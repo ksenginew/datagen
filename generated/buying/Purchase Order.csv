@@ -1,99 +1,135 @@
 ID,Supplier,Date,Required By,Company,Currency,Exchange Rate,Status,Item Code (Items),Item Name (Items),Required By (Items),Quantity (Items),Stock UOM (Items),UOM (Items),UOM Conversion Factor (Items),Rate (Items),Rate (Company Currency) (Items),Amount (Company Currency) (Items)
-PUR-ORD-2026-00001,Sabaragamuwa Adhesives & Solvents,2026-01-05,2026-01-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-01-12,198,Unit,Unit,1,1637.23,1637.23,324171.54
-PUR-ORD-2026-00001,Sabaragamuwa Adhesives & Solvents,2026-01-05,2026-01-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-01-12,59,Unit,Unit,1,92.3,92.3,5445.7
-PUR-ORD-2026-00002,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-01-12,2026-01-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-01-19,31,Litre,Litre,1,2250.54,2250.54,69766.74
-PUR-ORD-2026-00002,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-01-12,2026-01-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-01-19,51,Kg,Kg,1,1466.24,1466.24,74778.24
-PUR-ORD-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,2026-01-21,2026-01-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-01-28,31,Litre,Litre,1,2235.48,2235.48,69299.88
-PUR-ORD-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,2026-01-21,2026-01-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-01-28,40,Unit,Unit,1,113.91,113.91,4556.4
-PUR-ORD-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,2026-01-21,2026-01-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-01-28,117,Unit,Unit,1,1808.93,1808.93,211644.81
-PUR-ORD-2026-00004,Biyagama Polymer & EVA Industries,2026-01-27,2026-02-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-02-03,156,Kg,Kg,1,1432.08,1432.08,223404.48
-PUR-ORD-2026-00004,Biyagama Polymer & EVA Industries,2026-01-27,2026-02-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-02-03,138,Unit,Unit,1,1827.7,1827.7,252222.6
-PUR-ORD-2026-00004,Biyagama Polymer & EVA Industries,2026-01-27,2026-02-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-02-03,195,Unit,Unit,1,93.33,93.33,18199.35
-PUR-ORD-2026-00005,Colombo Pigments & Chemicals (Pvt) Ltd,2026-02-05,2026-02-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-02-12,165,Unit,Unit,1,1919.63,1919.63,316738.95
-PUR-ORD-2026-00005,Colombo Pigments & Chemicals (Pvt) Ltd,2026-02-05,2026-02-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-02-12,74,Unit,Unit,1,111.71,111.71,8266.54
-PUR-ORD-2026-00006,Ceylon PVC & Rubber Straps Co.,2026-02-13,2026-02-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-02-20,163,Unit,Unit,1,110.43,110.43,18000.09
-PUR-ORD-2026-00007,Biyagama Polymer & EVA Industries,2026-02-20,2026-02-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-02-27,146,Unit,Unit,1,17.26,17.26,2519.96
-PUR-ORD-2026-00008,Kandy Packaging & Labels (Pvt) Ltd,2026-02-26,2026-03-05,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-03-05,118,Unit,Unit,1,24.7,24.7,2914.6
-PUR-ORD-2026-00008,Kandy Packaging & Labels (Pvt) Ltd,2026-02-26,2026-03-05,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-03-05,155,Unit,Unit,1,1804.01,1804.01,279621.55
-PUR-ORD-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,2026-03-07,2026-03-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-03-14,95,Kg,Kg,1,1390.87,1390.87,132132.65
-PUR-ORD-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,2026-03-07,2026-03-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-03-14,20,Litre,Litre,1,2299.84,2299.84,45996.8
-PUR-ORD-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,2026-03-07,2026-03-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-03-14,148,Unit,Unit,1,1898.46,1898.46,280972.08
-PUR-ORD-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,2026-03-14,2026-03-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-03-21,115,Unit,Unit,1,25.66,25.66,2950.9
-PUR-ORD-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,2026-03-14,2026-03-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-03-21,155,Unit,Unit,1,114.6,114.6,17763.0
-PUR-ORD-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,2026-03-14,2026-03-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-03-21,145,Unit,Unit,1,90.44,90.44,13113.8
-PUR-ORD-2026-00011,Biyagama Polymer & EVA Industries,2026-03-19,2026-03-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-03-26,37,Unit,Unit,1,1938.43,1938.43,71721.91
-PUR-ORD-2026-00011,Biyagama Polymer & EVA Industries,2026-03-19,2026-03-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-03-26,52,Unit,Unit,1,24.07,24.07,1251.64
-PUR-ORD-2026-00011,Biyagama Polymer & EVA Industries,2026-03-19,2026-03-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-03-26,160,Unit,Unit,1,434.93,434.93,69588.8
-PUR-ORD-2026-00012,Sabaragamuwa Adhesives & Solvents,2026-03-27,2026-04-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-04-03,191,Unit,Unit,1,111.65,111.65,21325.15
-PUR-ORD-2026-00012,Sabaragamuwa Adhesives & Solvents,2026-03-27,2026-04-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-04-03,152,Kg,Kg,1,1393.21,1393.21,211767.92
-PUR-ORD-2026-00012,Sabaragamuwa Adhesives & Solvents,2026-03-27,2026-04-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-04-03,77,Unit,Unit,1,908.58,908.58,69960.66
-PUR-ORD-2026-00013,Sabaragamuwa Adhesives & Solvents,2026-04-07,2026-04-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-04-14,38,Unit,Unit,1,1684.29,1684.29,64003.02
-PUR-ORD-2026-00014,Ceylon PVC & Rubber Straps Co.,2026-04-12,2026-04-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-04-19,80,Unit,Unit,1,17.6,17.6,1408.0
-PUR-ORD-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-21,2026-04-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-04-28,141,Unit,Unit,1,25.77,25.77,3633.57
-PUR-ORD-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-21,2026-04-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-04-28,44,Unit,Unit,1,431.86,431.86,19001.84
-PUR-ORD-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-21,2026-04-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-04-28,110,Unit,Unit,1,109.16,109.16,12007.6
-PUR-ORD-2026-00016,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-04-26,2026-05-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-05-03,83,Litre,Litre,1,2132.15,2132.15,176968.45
-PUR-ORD-2026-00016,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-04-26,2026-05-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-05-03,134,Unit,Unit,1,1783.43,1783.43,238979.62
-PUR-ORD-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-06,2026-05-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-05-13,32,Unit,Unit,1,18.27,18.27,584.64
-PUR-ORD-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-06,2026-05-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-05-13,23,Unit,Unit,1,1936.76,1936.76,44545.48
-PUR-ORD-2026-00018,Colombo Pigments & Chemicals (Pvt) Ltd,2026-05-13,2026-05-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-05-20,35,Unit,Unit,1,918.14,918.14,32134.9
-PUR-ORD-2026-00019,Ceylon PVC & Rubber Straps Co.,2026-05-20,2026-05-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-05-27,59,Unit,Unit,1,17.44,17.44,1028.96
-PUR-ORD-2026-00019,Ceylon PVC & Rubber Straps Co.,2026-05-20,2026-05-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-05-27,34,Unit,Unit,1,453.56,453.56,15421.04
-PUR-ORD-2026-00020,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-28,2026-06-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-06-04,142,Unit,Unit,1,25.01,25.01,3551.42
-PUR-ORD-2026-00021,Biyagama Polymer & EVA Industries,2026-06-05,2026-06-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-06-12,37,Unit,Unit,1,25.44,25.44,941.28
-PUR-ORD-2026-00022,Sabaragamuwa Adhesives & Solvents,2026-06-12,2026-06-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-06-19,188,Unit,Unit,1,1663.81,1663.81,312796.28
-PUR-ORD-2026-00022,Sabaragamuwa Adhesives & Solvents,2026-06-12,2026-06-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-06-19,100,Unit,Unit,1,1930.42,1930.42,193042.0
-PUR-ORD-2026-00022,Sabaragamuwa Adhesives & Solvents,2026-06-12,2026-06-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-06-19,191,Unit,Unit,1,970.54,970.54,185373.14
-PUR-ORD-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,2026-06-20,2026-06-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-06-27,38,Kg,Kg,1,1331.3,1331.3,50589.4
-PUR-ORD-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,2026-06-20,2026-06-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-06-27,38,Unit,Unit,1,451.69,451.69,17164.22
-PUR-ORD-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,2026-06-20,2026-06-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-06-27,87,Litre,Litre,1,2119.14,2119.14,184365.18
-PUR-ORD-2026-00024,Ceylon PVC & Rubber Straps Co.,2026-06-26,2026-07-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-07-03,159,Unit,Unit,1,459.16,459.16,73006.44
-PUR-ORD-2026-00025,Kandy Packaging & Labels (Pvt) Ltd,2026-07-07,2026-07-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-07-14,87,Unit,Unit,1,91.35,91.35,7947.45
-PUR-ORD-2026-00026,Ceylon PVC & Rubber Straps Co.,2026-07-14,2026-07-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-07-21,107,Unit,Unit,1,24.26,24.26,2595.82
-PUR-ORD-2026-00026,Ceylon PVC & Rubber Straps Co.,2026-07-14,2026-07-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-07-21,149,Unit,Unit,1,109.87,109.87,16370.63
-PUR-ORD-2026-00027,Ceylon PVC & Rubber Straps Co.,2026-07-21,2026-07-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-07-28,105,Unit,Unit,1,1694.73,1694.73,177946.65
-PUR-ORD-2026-00028,Sabaragamuwa Adhesives & Solvents,2026-07-28,2026-08-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-08-04,48,Unit,Unit,1,909.65,909.65,43663.2
-PUR-ORD-2026-00028,Sabaragamuwa Adhesives & Solvents,2026-07-28,2026-08-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-08-04,159,Unit,Unit,1,17.16,17.16,2728.44
-PUR-ORD-2026-00028,Sabaragamuwa Adhesives & Solvents,2026-07-28,2026-08-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-08-04,169,Unit,Unit,1,1658.67,1658.67,280315.23
-PUR-ORD-2026-00029,Ceylon PVC & Rubber Straps Co.,2026-08-05,2026-08-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-08-12,73,Litre,Litre,1,2240.05,2240.05,163523.65
-PUR-ORD-2026-00030,Sabaragamuwa Adhesives & Solvents,2026-08-14,2026-08-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-08-21,65,Unit,Unit,1,98.62,98.62,6410.3
-PUR-ORD-2026-00030,Sabaragamuwa Adhesives & Solvents,2026-08-14,2026-08-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-08-21,65,Unit,Unit,1,112.6,112.6,7319.0
-PUR-ORD-2026-00030,Sabaragamuwa Adhesives & Solvents,2026-08-14,2026-08-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-08-21,125,Unit,Unit,1,25.76,25.76,3220.0
-PUR-ORD-2026-00031,Colombo Pigments & Chemicals (Pvt) Ltd,2026-08-19,2026-08-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-08-26,76,Unit,Unit,1,436.48,436.48,33172.48
-PUR-ORD-2026-00032,Biyagama Polymer & EVA Industries,2026-08-27,2026-09-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-09-03,122,Unit,Unit,1,108.11,108.11,13189.42
-PUR-ORD-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,2026-09-06,2026-09-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-ADH-006,Rubber Contact Adhesive,2026-09-13,86,Litre,Litre,1,2129.28,2129.28,183118.08
-PUR-ORD-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,2026-09-06,2026-09-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-09-13,29,Unit,Unit,1,1585.39,1585.39,45976.31
-PUR-ORD-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,2026-09-06,2026-09-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-09-13,108,Unit,Unit,1,1892.28,1892.28,204366.24
-PUR-ORD-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-14,2026-09-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-09-21,131,Unit,Unit,1,104.52,104.52,13692.12
-PUR-ORD-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-14,2026-09-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-09-21,195,Kg,Kg,1,1430.72,1430.72,278990.4
-PUR-ORD-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-14,2026-09-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-09-21,113,Unit,Unit,1,1638.66,1638.66,185168.58
-PUR-ORD-2026-00035,Kandy Packaging & Labels (Pvt) Ltd,2026-09-20,2026-09-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-09-27,190,Unit,Unit,1,17.84,17.84,3389.6
-PUR-ORD-2026-00035,Kandy Packaging & Labels (Pvt) Ltd,2026-09-20,2026-09-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-09-27,198,Kg,Kg,1,1371.39,1371.39,271535.22
-PUR-ORD-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,2026-09-27,2026-10-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-10-04,160,Unit,Unit,1,98.17,98.17,15707.2
-PUR-ORD-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,2026-09-27,2026-10-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-10-04,93,Kg,Kg,1,1359.43,1359.43,126426.99
-PUR-ORD-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,2026-09-27,2026-10-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-10-04,139,Unit,Unit,1,944.47,944.47,131281.33
-PUR-ORD-2026-00037,Kandy Packaging & Labels (Pvt) Ltd,2026-10-06,2026-10-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-10-13,151,Kg,Kg,1,1422.94,1422.94,214863.94
-PUR-ORD-2026-00038,Biyagama Polymer & EVA Industries,2026-10-12,2026-10-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-10-19,26,Unit,Unit,1,90.69,90.69,2357.94
-PUR-ORD-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,2026-10-19,2026-10-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-10-26,146,Unit,Unit,1,24.75,24.75,3613.5
-PUR-ORD-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,2026-10-19,2026-10-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2026-10-26,187,Unit,Unit,1,112.06,112.06,20955.22
-PUR-ORD-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,2026-10-19,2026-10-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-10-26,128,Unit,Unit,1,923.29,923.29,118181.12
-PUR-ORD-2026-00040,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-10-26,2026-11-02,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-11-02,190,Unit,Unit,1,95.3,95.3,18107.0
-PUR-ORD-2026-00040,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-10-26,2026-11-02,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-11-02,133,Unit,Unit,1,455.07,455.07,60524.31
-PUR-ORD-2026-00041,Biyagama Polymer & EVA Industries,2026-11-07,2026-11-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-11-14,83,Unit,Unit,1,465.29,465.29,38619.07
-PUR-ORD-2026-00041,Biyagama Polymer & EVA Industries,2026-11-07,2026-11-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-11-14,153,Unit,Unit,1,24.96,24.96,3818.88
-PUR-ORD-2026-00041,Biyagama Polymer & EVA Industries,2026-11-07,2026-11-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-11-14,90,Kg,Kg,1,1391.58,1391.58,125242.2
-PUR-ORD-2026-00042,Ceylon PVC & Rubber Straps Co.,2026-11-13,2026-11-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-EVA-002,EVA Foam Sheet 12mm,2026-11-20,79,Unit,Unit,1,1828.36,1828.36,144440.44
-PUR-ORD-2026-00042,Ceylon PVC & Rubber Straps Co.,2026-11-13,2026-11-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-11-20,200,Unit,Unit,1,92.28,92.28,18456.0
-PUR-ORD-2026-00042,Ceylon PVC & Rubber Straps Co.,2026-11-13,2026-11-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-11-20,124,Unit,Unit,1,17.7,17.7,2194.8
-PUR-ORD-2026-00043,Colombo Pigments & Chemicals (Pvt) Ltd,2026-11-19,2026-11-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2026-11-26,167,Unit,Unit,1,24.7,24.7,4124.9
-PUR-ORD-2026-00043,Colombo Pigments & Chemicals (Pvt) Ltd,2026-11-19,2026-11-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-11-26,110,Unit,Unit,1,1616.77,1616.77,177844.7
-PUR-ORD-2026-00044,Colombo Pigments & Chemicals (Pvt) Ltd,2026-11-28,2026-12-05,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PIG-005,Rubber Pigment Masterbatch,2026-12-05,131,Kg,Kg,1,1397.99,1397.99,183136.69
-PUR-ORD-2026-00045,Kandy Packaging & Labels (Pvt) Ltd,2026-12-07,2026-12-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-12-14,52,Unit,Unit,1,471.63,471.63,24524.76
-PUR-ORD-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-13,2026-12-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-MLD-007,Silicone Mold Release Spray,2026-12-20,66,Unit,Unit,1,907.28,907.28,59880.48
-PUR-ORD-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-13,2026-12-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2026-12-20,103,Unit,Unit,1,92.26,92.26,9502.78
-PUR-ORD-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-13,2026-12-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-LBL-008,Slipper Size Sticker Roll,2026-12-20,106,Unit,Unit,1,461.76,461.76,48946.56
-PUR-ORD-2026-00047,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-20,2026-12-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBR-001,Natural Rubber Sheet,2026-12-27,33,Unit,Unit,1,1732.48,1732.48,57171.84
-PUR-ORD-2026-00047,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-20,2026-12-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-TAG-009,Slipper Hang Tag,2026-12-27,77,Unit,Unit,1,18.27,18.27,1406.79
-PUR-ORD-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-26,2027-01-02,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-STR-003,PVC Slipper Strap,2027-01-02,141,Unit,Unit,1,96.61,96.61,13622.01
-PUR-ORD-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-26,2027-01-02,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-RBS-004,Rubber Strap (Y-Shape),2027-01-02,139,Unit,Unit,1,112.19,112.19,15594.41
-PUR-ORD-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-26,2027-01-02,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,RM-PKG-010,Polybag Slipper Packaging,2027-01-02,62,Unit,Unit,1,25.26,25.26,1566.12
+PUR-ORD-2026-00001,Sabaragamuwa Adhesives & Solvents,2026-01-05,2026-01-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,2026-01-12,107,Unit,Unit,1,1613.0,1613.0,172591.0
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-01-12,75,Unit,Unit,1,99.0,99.0,7425.0
+PUR-ORD-2026-00002,Colombo Pigments & Chemicals (Pvt) Ltd,2026-01-12,2026-01-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-01-19,174,Litre,Litre,1,2148.0,2148.0,373752.0
+PUR-ORD-2026-00003,Sabaragamuwa Adhesives & Solvents,2026-01-21,2026-01-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-01-28,161,Unit,Unit,1,930.0,930.0,149730.0
+PUR-ORD-2026-00004,Sabaragamuwa Adhesives & Solvents,2026-01-28,2026-02-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-02-04,189,Unit,Unit,1,1800.0,1800.0,340200.0
+PUR-ORD-2026-00005,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-02-05,2026-02-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-02-12,61,Kg,Kg,1,1382.0,1382.0,84302.0
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-02-12,73,Unit,Unit,1,458.0,458.0,33434.0
+PUR-ORD-2026-00006,Sabaragamuwa Adhesives & Solvents,2026-02-14,2026-02-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-02-21,138,Unit,Unit,1,94.0,94.0,12972.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-02-21,183,Unit,Unit,1,18.0,18.0,3294.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-02-21,76,Unit,Unit,1,112.0,112.0,8512.0
+PUR-ORD-2026-00007,Ceylon PVC & Rubber Straps Co.,2026-02-19,2026-02-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-02-26,165,Kg,Kg,1,1453.0,1453.0,239745.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-02-26,100,Unit,Unit,1,1797.0,1797.0,179700.0
+PUR-ORD-2026-00008,Biyagama Polymer & EVA Industries,2026-02-27,2026-03-06,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-03-06,87,Unit,Unit,1,97.0,97.0,8439.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-03-06,129,Unit,Unit,1,114.0,114.0,14706.0
+PUR-ORD-2026-00009,Biyagama Polymer & EVA Industries,2026-03-06,2026-03-13,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-03-13,59,Unit,Unit,1,456.0,456.0,26904.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-03-13,194,Unit,Unit,1,1836.0,1836.0,356184.0
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,2026-03-13,36,Unit,Unit,1,1631.0,1631.0,58716.0
+PUR-ORD-2026-00010,Sabaragamuwa Adhesives & Solvents,2026-03-13,2026-03-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-03-20,88,Unit,Unit,1,1900.0,1900.0,167200.0
+PUR-ORD-2026-00011,Colombo Pigments & Chemicals (Pvt) Ltd,2026-03-19,2026-03-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-03-26,87,Unit,Unit,1,471.0,471.0,40977.0
+PUR-ORD-2026-00012,Kandy Packaging & Labels (Pvt) Ltd,2026-03-28,2026-04-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-04-04,115,Unit,Unit,1,18.0,18.0,2070.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-04-04,158,Unit,Unit,1,115.0,115.0,18170.0
+PUR-ORD-2026-00013,Colombo Pigments & Chemicals (Pvt) Ltd,2026-04-05,2026-04-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-04-12,98,Unit,Unit,1,1802.0,1802.0,176596.0
+PUR-ORD-2026-00014,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-04-14,2026-04-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-04-21,188,Unit,Unit,1,449.0,449.0,84412.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-04-21,160,Unit,Unit,1,1788.0,1788.0,286080.0
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-04-21,155,Unit,Unit,1,99.0,99.0,15345.0
+PUR-ORD-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-19,2026-04-26,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-04-26,152,Unit,Unit,1,945.0,945.0,143640.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-04-26,83,Litre,Litre,1,2139.0,2139.0,177537.0
+PUR-ORD-2026-00016,Sabaragamuwa Adhesives & Solvents,2026-04-26,2026-05-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,2026-05-03,181,Unit,Unit,1,1577.0,1577.0,285437.0
+PUR-ORD-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-05,2026-05-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-05-12,158,Unit,Unit,1,106.0,106.0,16748.0
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-05-12,166,Kg,Kg,1,1411.0,1411.0,234226.0
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-05-12,82,Unit,Unit,1,463.0,463.0,37966.0
+PUR-ORD-2026-00018,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-12,2026-05-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-05-19,139,Unit,Unit,1,985.0,985.0,136915.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-05-19,33,Litre,Litre,1,2238.0,2238.0,73854.0
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,2026-05-19,185,Unit,Unit,1,24.0,24.0,4440.0
+PUR-ORD-2026-00019,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-21,2026-05-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-05-28,157,Unit,Unit,1,109.0,109.0,17113.0
+PUR-ORD-2026-00020,Colombo Pigments & Chemicals (Pvt) Ltd,2026-05-26,2026-06-02,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-06-02,160,Unit,Unit,1,1776.0,1776.0,284160.0
+PUR-ORD-2026-00021,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-06-07,2026-06-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-06-14,144,Unit,Unit,1,95.0,95.0,13680.0
+PUR-ORD-2026-00022,Colombo Pigments & Chemicals (Pvt) Ltd,2026-06-12,2026-06-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-06-19,136,Unit,Unit,1,930.0,930.0,126480.0
+PUR-ORD-2026-00023,Biyagama Polymer & EVA Industries,2026-06-21,2026-06-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-06-28,34,Kg,Kg,1,1411.0,1411.0,47974.0
+PUR-ORD-2026-00024,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-06-26,2026-07-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,2026-07-03,148,Unit,Unit,1,26.0,26.0,3848.0
+PUR-ORD-2026-00025,Sabaragamuwa Adhesives & Solvents,2026-07-05,2026-07-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-07-12,172,Unit,Unit,1,91.0,91.0,15652.0
+PUR-ORD-2026-00026,Sabaragamuwa Adhesives & Solvents,2026-07-13,2026-07-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,2026-07-20,178,Unit,Unit,1,24.0,24.0,4272.0
+PUR-ORD-2026-00027,Ceylon PVC & Rubber Straps Co.,2026-07-21,2026-07-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-07-28,87,Litre,Litre,1,2177.0,2177.0,189399.0
+PUR-ORD-2026-00028,Colombo Pigments & Chemicals (Pvt) Ltd,2026-07-28,2026-08-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-08-04,179,Unit,Unit,1,1942.0,1942.0,347618.0
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,2026-08-04,45,Unit,Unit,1,1580.0,1580.0,71100.0
+PUR-ORD-2026-00029,Biyagama Polymer & EVA Industries,2026-08-07,2026-08-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-08-14,92,Unit,Unit,1,1787.0,1787.0,164404.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-08-14,159,Unit,Unit,1,112.0,112.0,17808.0
+PUR-ORD-2026-00030,Kandy Packaging & Labels (Pvt) Ltd,2026-08-14,2026-08-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-08-21,49,Kg,Kg,1,1455.0,1455.0,71295.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-08-21,161,Unit,Unit,1,1786.0,1786.0,287546.0
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-08-21,92,Unit,Unit,1,96.0,96.0,8832.0
+PUR-ORD-2026-00031,Kandy Packaging & Labels (Pvt) Ltd,2026-08-20,2026-08-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-08-27,33,Kg,Kg,1,1343.0,1343.0,44319.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-08-27,128,Unit,Unit,1,19.0,19.0,2432.0
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-08-27,31,Unit,Unit,1,428.0,428.0,13268.0
+PUR-ORD-2026-00032,Biyagama Polymer & EVA Industries,2026-08-28,2026-09-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,2026-09-04,48,Unit,Unit,1,431.0,431.0,20688.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-09-04,196,Unit,Unit,1,19.0,19.0,3724.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-09-04,159,Unit,Unit,1,906.0,906.0,144054.0
+PUR-ORD-2026-00033,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-07,2026-09-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,2026-09-14,113,Unit,Unit,1,1716.0,1716.0,193908.0
+PUR-ORD-2026-00034,Kandy Packaging & Labels (Pvt) Ltd,2026-09-13,2026-09-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-09-20,163,Unit,Unit,1,1921.0,1921.0,313123.0
+PUR-ORD-2026-00035,Biyagama Polymer & EVA Industries,2026-09-21,2026-09-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-09-28,26,Unit,Unit,1,92.0,92.0,2392.0
+PUR-ORD-2026-00036,Ceylon PVC & Rubber Straps Co.,2026-09-27,2026-10-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-10-04,29,Unit,Unit,1,1916.0,1916.0,55564.0
+PUR-ORD-2026-00037,Ceylon PVC & Rubber Straps Co.,2026-10-05,2026-10-12,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-10-12,188,Unit,Unit,1,107.0,107.0,20116.0
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,2026-10-12,104,Unit,Unit,1,24.0,24.0,2496.0
+PUR-ORD-2026-00038,Kandy Packaging & Labels (Pvt) Ltd,2026-10-13,2026-10-20,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-10-20,49,Unit,Unit,1,986.0,986.0,48314.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-10-20,86,Unit,Unit,1,17.0,17.0,1462.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-10-20,87,Litre,Litre,1,2098.0,2098.0,182526.0
+PUR-ORD-2026-00039,Kandy Packaging & Labels (Pvt) Ltd,2026-10-20,2026-10-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-10-27,118,Unit,Unit,1,988.0,988.0,116584.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-10-27,68,Unit,Unit,1,18.0,18.0,1224.0
+PUR-ORD-2026-00040,Sabaragamuwa Adhesives & Solvents,2026-10-27,2026-11-03,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-11-03,190,Unit,Unit,1,115.0,115.0,21850.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-11-03,179,Litre,Litre,1,2159.0,2159.0,386461.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-11-03,51,Unit,Unit,1,971.0,971.0,49521.0
+PUR-ORD-2026-00041,Kandy Packaging & Labels (Pvt) Ltd,2026-11-07,2026-11-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-11-14,161,Litre,Litre,1,2118.0,2118.0,340998.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-11-14,127,Unit,Unit,1,966.0,966.0,122682.0
+PUR-ORD-2026-00042,Sabaragamuwa Adhesives & Solvents,2026-11-14,2026-11-21,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2026-11-21,93,Kg,Kg,1,1359.0,1359.0,126387.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,2026-11-21,168,Unit,Unit,1,960.0,960.0,161280.0
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,2026-11-21,102,Unit,Unit,1,1644.0,1644.0,167688.0
+PUR-ORD-2026-00043,Sabaragamuwa Adhesives & Solvents,2026-11-21,2026-11-28,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-11-28,151,Unit,Unit,1,97.0,97.0,14647.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,2026-11-28,178,Unit,Unit,1,1820.0,1820.0,323960.0
+PUR-ORD-2026-00044,Biyagama Polymer & EVA Industries,2026-11-28,2026-12-05,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,2026-12-05,31,Unit,Unit,1,93.0,93.0,2883.0
+PUR-ORD-2026-00045,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-07,2026-12-14,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,2026-12-14,146,Unit,Unit,1,25.0,25.0,3650.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2026-12-14,57,Unit,Unit,1,112.0,112.0,6384.0
+PUR-ORD-2026-00046,Biyagama Polymer & EVA Industries,2026-12-12,2026-12-19,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-12-19,32,Unit,Unit,1,18.0,18.0,576.0
+PUR-ORD-2026-00047,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-20,2026-12-27,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,2026-12-27,176,Unit,Unit,1,19.0,19.0,3344.0
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,2026-12-27,149,Unit,Unit,1,25.0,25.0,3725.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,2026-12-27,160,Litre,Litre,1,2188.0,2188.0,350080.0
+PUR-ORD-2026-00048,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-28,2027-01-04,Wealth Footwear Industries (Pvt) Ltd,LKR,1,Completed,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),2027-01-04,144,Unit,Unit,1,111.0,111.0,15984.0
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,2027-01-04,90,Kg,Kg,1,1392.0,1392.0,125280.0

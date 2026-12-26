@@ -1,99 +1,135 @@
 ID,Supplier,Posting Date,Edit Posting Date and Time,Due Date,Supplier Invoice No,Supplier Invoice Date,Credit To,Item (Items),Item Name (Items),Accepted Qty (Items),UOM (Items),UOM Conversion Factor (Items),Accepted Qty in Stock UOM (Items),Rate (Items),Amount (Items),Rate (Company Currency) (Items),Amount (Company Currency) (Items)
-ACC-PINV-2026-00001,Sabaragamuwa Adhesives & Solvents,2026-01-10,1,2026-02-09,SINV-011-5552,2026-01-10,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,198,Unit,1,198,1637.23,324171.54,1637.23,324171.54
-ACC-PINV-2026-00001,Sabaragamuwa Adhesives & Solvents,2026-01-10,1,2026-02-09,SINV-011-6514,2026-01-10,Creditors - WF,RM-STR-003,PVC Slipper Strap,59,Unit,1,59,92.3,5445.7,92.3,5445.7
-ACC-PINV-2026-00002,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-01-17,1,2026-02-16,SINV-012-9785,2026-01-17,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,31,Litre,1,31,2250.54,69766.74,2250.54,69766.74
-ACC-PINV-2026-00002,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-01-17,1,2026-02-16,SINV-012-7201,2026-01-17,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,51,Kg,1,51,1466.24,74778.24,1466.24,74778.24
-ACC-PINV-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,2026-01-26,1,2026-02-25,SINV-013-5741,2026-01-26,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,31,Litre,1,31,2235.48,69299.88,2235.48,69299.88
-ACC-PINV-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,2026-01-26,1,2026-02-25,SINV-013-2654,2026-01-26,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),40,Unit,1,40,113.91,4556.4,113.91,4556.4
-ACC-PINV-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,2026-01-26,1,2026-02-25,SINV-013-6977,2026-01-26,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,117,Unit,1,117,1808.93,211644.81,1808.93,211644.81
-ACC-PINV-2026-00004,Biyagama Polymer & EVA Industries,2026-02-01,1,2026-03-03,SINV-014-3677,2026-02-01,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,156,Kg,1,156,1432.08,223404.48,1432.08,223404.48
-ACC-PINV-2026-00004,Biyagama Polymer & EVA Industries,2026-02-01,1,2026-03-03,SINV-014-4598,2026-02-01,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,138,Unit,1,138,1827.7,252222.6,1827.7,252222.6
-ACC-PINV-2026-00004,Biyagama Polymer & EVA Industries,2026-02-01,1,2026-03-03,SINV-014-1916,2026-02-01,Creditors - WF,RM-STR-003,PVC Slipper Strap,195,Unit,1,195,93.33,18199.35,93.33,18199.35
-ACC-PINV-2026-00005,Colombo Pigments & Chemicals (Pvt) Ltd,2026-02-10,1,2026-03-12,SINV-021-6155,2026-02-10,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,165,Unit,1,165,1919.63,316738.95,1919.63,316738.95
-ACC-PINV-2026-00005,Colombo Pigments & Chemicals (Pvt) Ltd,2026-02-10,1,2026-03-12,SINV-021-7482,2026-02-10,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),74,Unit,1,74,111.71,8266.54,111.71,8266.54
-ACC-PINV-2026-00006,Ceylon PVC & Rubber Straps Co.,2026-02-18,1,2026-03-20,SINV-022-8019,2026-02-18,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),163,Unit,1,163,110.43,18000.09,110.43,18000.09
-ACC-PINV-2026-00007,Biyagama Polymer & EVA Industries,2026-02-25,1,2026-03-27,SINV-023-1771,2026-02-25,Creditors - WF,RM-TAG-009,Slipper Hang Tag,146,Unit,1,146,17.26,2519.96,17.26,2519.96
-ACC-PINV-2026-00008,Kandy Packaging & Labels (Pvt) Ltd,2026-03-03,1,2026-04-02,SINV-024-8668,2026-03-03,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,118,Unit,1,118,24.7,2914.6,24.7,2914.6
-ACC-PINV-2026-00008,Kandy Packaging & Labels (Pvt) Ltd,2026-03-03,1,2026-04-02,SINV-024-1188,2026-03-03,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,155,Unit,1,155,1804.01,279621.55,1804.01,279621.55
-ACC-PINV-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,2026-03-12,1,2026-04-11,SINV-031-8433,2026-03-12,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,95,Kg,1,95,1390.87,132132.65,1390.87,132132.65
-ACC-PINV-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,2026-03-12,1,2026-04-11,SINV-031-5315,2026-03-12,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,20,Litre,1,20,2299.84,45996.8,2299.84,45996.8
-ACC-PINV-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,2026-03-12,1,2026-04-11,SINV-031-9317,2026-03-12,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,148,Unit,1,148,1898.46,280972.08,1898.46,280972.08
-ACC-PINV-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,2026-03-19,1,2026-04-18,SINV-032-9837,2026-03-19,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,115,Unit,1,115,25.66,2950.9,25.66,2950.9
-ACC-PINV-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,2026-03-19,1,2026-04-18,SINV-032-6310,2026-03-19,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),155,Unit,1,155,114.6,17763.0,114.6,17763.0
-ACC-PINV-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,2026-03-19,1,2026-04-18,SINV-032-6947,2026-03-19,Creditors - WF,RM-STR-003,PVC Slipper Strap,145,Unit,1,145,90.44,13113.8,90.44,13113.8
-ACC-PINV-2026-00011,Biyagama Polymer & EVA Industries,2026-03-24,1,2026-04-23,SINV-033-9727,2026-03-24,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,37,Unit,1,37,1938.43,71721.91,1938.43,71721.91
-ACC-PINV-2026-00011,Biyagama Polymer & EVA Industries,2026-03-24,1,2026-04-23,SINV-033-8787,2026-03-24,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,52,Unit,1,52,24.07,1251.64,24.07,1251.64
-ACC-PINV-2026-00011,Biyagama Polymer & EVA Industries,2026-03-24,1,2026-04-23,SINV-033-9645,2026-03-24,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,160,Unit,1,160,434.93,69588.8,434.93,69588.8
-ACC-PINV-2026-00012,Sabaragamuwa Adhesives & Solvents,2026-04-01,1,2026-05-01,SINV-034-8177,2026-04-01,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),191,Unit,1,191,111.65,21325.15,111.65,21325.15
-ACC-PINV-2026-00012,Sabaragamuwa Adhesives & Solvents,2026-04-01,1,2026-05-01,SINV-034-5061,2026-04-01,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,152,Kg,1,152,1393.21,211767.92,1393.21,211767.92
-ACC-PINV-2026-00012,Sabaragamuwa Adhesives & Solvents,2026-04-01,1,2026-05-01,SINV-034-1344,2026-04-01,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,77,Unit,1,77,908.58,69960.66,908.58,69960.66
-ACC-PINV-2026-00013,Sabaragamuwa Adhesives & Solvents,2026-04-12,1,2026-05-12,SINV-041-1964,2026-04-12,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,38,Unit,1,38,1684.29,64003.02,1684.29,64003.02
-ACC-PINV-2026-00014,Ceylon PVC & Rubber Straps Co.,2026-04-17,1,2026-05-17,SINV-042-8953,2026-04-17,Creditors - WF,RM-TAG-009,Slipper Hang Tag,80,Unit,1,80,17.6,1408.0,17.6,1408.0
-ACC-PINV-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-26,1,2026-05-26,SINV-043-4119,2026-04-26,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,141,Unit,1,141,25.77,3633.57,25.77,3633.57
-ACC-PINV-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-26,1,2026-05-26,SINV-043-8062,2026-04-26,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,44,Unit,1,44,431.86,19001.84,431.86,19001.84
-ACC-PINV-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-26,1,2026-05-26,SINV-043-8651,2026-04-26,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),110,Unit,1,110,109.16,12007.6,109.16,12007.6
-ACC-PINV-2026-00016,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-01,1,2026-05-31,SINV-044-9786,2026-05-01,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,83,Litre,1,83,2132.15,176968.45,2132.15,176968.45
-ACC-PINV-2026-00016,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-01,1,2026-05-31,SINV-044-4006,2026-05-01,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,134,Unit,1,134,1783.43,238979.62,1783.43,238979.62
-ACC-PINV-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-11,1,2026-06-10,SINV-051-9856,2026-05-11,Creditors - WF,RM-TAG-009,Slipper Hang Tag,32,Unit,1,32,18.27,584.64,18.27,584.64
-ACC-PINV-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-11,1,2026-06-10,SINV-051-4872,2026-05-11,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,23,Unit,1,23,1936.76,44545.48,1936.76,44545.48
-ACC-PINV-2026-00018,Colombo Pigments & Chemicals (Pvt) Ltd,2026-05-18,1,2026-06-17,SINV-052-1035,2026-05-18,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,35,Unit,1,35,918.14,32134.9,918.14,32134.9
-ACC-PINV-2026-00019,Ceylon PVC & Rubber Straps Co.,2026-05-25,1,2026-06-24,SINV-053-4566,2026-05-25,Creditors - WF,RM-TAG-009,Slipper Hang Tag,59,Unit,1,59,17.44,1028.96,17.44,1028.96
-ACC-PINV-2026-00019,Ceylon PVC & Rubber Straps Co.,2026-05-25,1,2026-06-24,SINV-053-9883,2026-05-25,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,34,Unit,1,34,453.56,15421.04,453.56,15421.04
-ACC-PINV-2026-00020,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-06-02,1,2026-07-02,SINV-054-9701,2026-06-02,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,142,Unit,1,142,25.01,3551.42,25.01,3551.42
-ACC-PINV-2026-00021,Biyagama Polymer & EVA Industries,2026-06-10,1,2026-07-10,SINV-061-4853,2026-06-10,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,37,Unit,1,37,25.44,941.28,25.44,941.28
-ACC-PINV-2026-00022,Sabaragamuwa Adhesives & Solvents,2026-06-17,1,2026-07-17,SINV-062-9565,2026-06-17,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,188,Unit,1,188,1663.81,312796.28,1663.81,312796.28
-ACC-PINV-2026-00022,Sabaragamuwa Adhesives & Solvents,2026-06-17,1,2026-07-17,SINV-062-4346,2026-06-17,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,100,Unit,1,100,1930.42,193042.0,1930.42,193042.0
-ACC-PINV-2026-00022,Sabaragamuwa Adhesives & Solvents,2026-06-17,1,2026-07-17,SINV-062-4910,2026-06-17,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,191,Unit,1,191,970.54,185373.14,970.54,185373.14
-ACC-PINV-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,2026-06-25,1,2026-07-25,SINV-063-2638,2026-06-25,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,38,Kg,1,38,1331.3,50589.4,1331.3,50589.4
-ACC-PINV-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,2026-06-25,1,2026-07-25,SINV-063-9288,2026-06-25,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,38,Unit,1,38,451.69,17164.22,451.69,17164.22
-ACC-PINV-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,2026-06-25,1,2026-07-25,SINV-063-6718,2026-06-25,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,87,Litre,1,87,2119.14,184365.18,2119.14,184365.18
-ACC-PINV-2026-00024,Ceylon PVC & Rubber Straps Co.,2026-07-01,1,2026-07-31,SINV-064-9666,2026-07-01,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,159,Unit,1,159,459.16,73006.44,459.16,73006.44
-ACC-PINV-2026-00025,Kandy Packaging & Labels (Pvt) Ltd,2026-07-12,1,2026-08-11,SINV-071-2753,2026-07-12,Creditors - WF,RM-STR-003,PVC Slipper Strap,87,Unit,1,87,91.35,7947.45,91.35,7947.45
-ACC-PINV-2026-00026,Ceylon PVC & Rubber Straps Co.,2026-07-19,1,2026-08-18,SINV-072-5325,2026-07-19,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,107,Unit,1,107,24.26,2595.82,24.26,2595.82
-ACC-PINV-2026-00026,Ceylon PVC & Rubber Straps Co.,2026-07-19,1,2026-08-18,SINV-072-1832,2026-07-19,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),149,Unit,1,149,109.87,16370.63,109.87,16370.63
-ACC-PINV-2026-00027,Ceylon PVC & Rubber Straps Co.,2026-07-26,1,2026-08-25,SINV-073-5291,2026-07-26,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,105,Unit,1,105,1694.73,177946.65,1694.73,177946.65
-ACC-PINV-2026-00028,Sabaragamuwa Adhesives & Solvents,2026-08-02,1,2026-09-01,SINV-074-3442,2026-08-02,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,48,Unit,1,48,909.65,43663.2,909.65,43663.2
-ACC-PINV-2026-00028,Sabaragamuwa Adhesives & Solvents,2026-08-02,1,2026-09-01,SINV-074-7049,2026-08-02,Creditors - WF,RM-TAG-009,Slipper Hang Tag,159,Unit,1,159,17.16,2728.44,17.16,2728.44
-ACC-PINV-2026-00028,Sabaragamuwa Adhesives & Solvents,2026-08-02,1,2026-09-01,SINV-074-8041,2026-08-02,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,169,Unit,1,169,1658.67,280315.23,1658.67,280315.23
-ACC-PINV-2026-00029,Ceylon PVC & Rubber Straps Co.,2026-08-10,1,2026-09-09,SINV-081-2684,2026-08-10,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,73,Litre,1,73,2240.05,163523.65,2240.05,163523.65
-ACC-PINV-2026-00030,Sabaragamuwa Adhesives & Solvents,2026-08-19,1,2026-09-18,SINV-082-1406,2026-08-19,Creditors - WF,RM-STR-003,PVC Slipper Strap,65,Unit,1,65,98.62,6410.3,98.62,6410.3
-ACC-PINV-2026-00030,Sabaragamuwa Adhesives & Solvents,2026-08-19,1,2026-09-18,SINV-082-6442,2026-08-19,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),65,Unit,1,65,112.6,7319.0,112.6,7319.0
-ACC-PINV-2026-00030,Sabaragamuwa Adhesives & Solvents,2026-08-19,1,2026-09-18,SINV-082-5065,2026-08-19,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,125,Unit,1,125,25.76,3220.0,25.76,3220.0
-ACC-PINV-2026-00031,Colombo Pigments & Chemicals (Pvt) Ltd,2026-08-24,1,2026-09-23,SINV-083-8541,2026-08-24,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,76,Unit,1,76,436.48,33172.48,436.48,33172.48
-ACC-PINV-2026-00032,Biyagama Polymer & EVA Industries,2026-09-01,1,2026-10-01,SINV-084-2137,2026-09-01,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),122,Unit,1,122,108.11,13189.42,108.11,13189.42
-ACC-PINV-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,2026-09-11,1,2026-10-11,SINV-091-5349,2026-09-11,Creditors - WF,RM-ADH-006,Rubber Contact Adhesive,86,Litre,1,86,2129.28,183118.08,2129.28,183118.08
-ACC-PINV-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,2026-09-11,1,2026-10-11,SINV-091-8119,2026-09-11,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,29,Unit,1,29,1585.39,45976.31,1585.39,45976.31
-ACC-PINV-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,2026-09-11,1,2026-10-11,SINV-091-6139,2026-09-11,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,108,Unit,1,108,1892.28,204366.24,1892.28,204366.24
-ACC-PINV-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-19,1,2026-10-19,SINV-092-9821,2026-09-19,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),131,Unit,1,131,104.52,13692.12,104.52,13692.12
-ACC-PINV-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-19,1,2026-10-19,SINV-092-4228,2026-09-19,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,195,Kg,1,195,1430.72,278990.4,1430.72,278990.4
-ACC-PINV-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-19,1,2026-10-19,SINV-092-6409,2026-09-19,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,113,Unit,1,113,1638.66,185168.58,1638.66,185168.58
-ACC-PINV-2026-00035,Kandy Packaging & Labels (Pvt) Ltd,2026-09-25,1,2026-10-25,SINV-093-7592,2026-09-25,Creditors - WF,RM-TAG-009,Slipper Hang Tag,190,Unit,1,190,17.84,3389.6,17.84,3389.6
-ACC-PINV-2026-00035,Kandy Packaging & Labels (Pvt) Ltd,2026-09-25,1,2026-10-25,SINV-093-3085,2026-09-25,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,198,Kg,1,198,1371.39,271535.22,1371.39,271535.22
-ACC-PINV-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,2026-10-02,1,2026-11-01,SINV-094-5978,2026-10-02,Creditors - WF,RM-STR-003,PVC Slipper Strap,160,Unit,1,160,98.17,15707.2,98.17,15707.2
-ACC-PINV-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,2026-10-02,1,2026-11-01,SINV-094-6279,2026-10-02,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,93,Kg,1,93,1359.43,126426.99,1359.43,126426.99
-ACC-PINV-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,2026-10-02,1,2026-11-01,SINV-094-4501,2026-10-02,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,139,Unit,1,139,944.47,131281.33,944.47,131281.33
-ACC-PINV-2026-00037,Kandy Packaging & Labels (Pvt) Ltd,2026-10-11,1,2026-11-10,SINV-101-6491,2026-10-11,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,151,Kg,1,151,1422.94,214863.94,1422.94,214863.94
-ACC-PINV-2026-00038,Biyagama Polymer & EVA Industries,2026-10-17,1,2026-11-16,SINV-102-8784,2026-10-17,Creditors - WF,RM-STR-003,PVC Slipper Strap,26,Unit,1,26,90.69,2357.94,90.69,2357.94
-ACC-PINV-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,2026-10-24,1,2026-11-23,SINV-103-3417,2026-10-24,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,146,Unit,1,146,24.75,3613.5,24.75,3613.5
-ACC-PINV-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,2026-10-24,1,2026-11-23,SINV-103-2746,2026-10-24,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),187,Unit,1,187,112.06,20955.22,112.06,20955.22
-ACC-PINV-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,2026-10-24,1,2026-11-23,SINV-103-9486,2026-10-24,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,128,Unit,1,128,923.29,118181.12,923.29,118181.12
-ACC-PINV-2026-00040,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-10-31,1,2026-11-30,SINV-104-6198,2026-10-31,Creditors - WF,RM-STR-003,PVC Slipper Strap,190,Unit,1,190,95.3,18107.0,95.3,18107.0
-ACC-PINV-2026-00040,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-10-31,1,2026-11-30,SINV-104-9270,2026-10-31,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,133,Unit,1,133,455.07,60524.31,455.07,60524.31
-ACC-PINV-2026-00041,Biyagama Polymer & EVA Industries,2026-11-12,1,2026-12-12,SINV-111-5543,2026-11-12,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,83,Unit,1,83,465.29,38619.07,465.29,38619.07
-ACC-PINV-2026-00041,Biyagama Polymer & EVA Industries,2026-11-12,1,2026-12-12,SINV-111-4919,2026-11-12,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,153,Unit,1,153,24.96,3818.88,24.96,3818.88
-ACC-PINV-2026-00041,Biyagama Polymer & EVA Industries,2026-11-12,1,2026-12-12,SINV-111-5681,2026-11-12,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,90,Kg,1,90,1391.58,125242.2,1391.58,125242.2
-ACC-PINV-2026-00042,Ceylon PVC & Rubber Straps Co.,2026-11-18,1,2026-12-18,SINV-112-3503,2026-11-18,Creditors - WF,RM-EVA-002,EVA Foam Sheet 12mm,79,Unit,1,79,1828.36,144440.44,1828.36,144440.44
-ACC-PINV-2026-00042,Ceylon PVC & Rubber Straps Co.,2026-11-18,1,2026-12-18,SINV-112-7797,2026-11-18,Creditors - WF,RM-STR-003,PVC Slipper Strap,200,Unit,1,200,92.28,18456.0,92.28,18456.0
-ACC-PINV-2026-00042,Ceylon PVC & Rubber Straps Co.,2026-11-18,1,2026-12-18,SINV-112-8633,2026-11-18,Creditors - WF,RM-TAG-009,Slipper Hang Tag,124,Unit,1,124,17.7,2194.8,17.7,2194.8
-ACC-PINV-2026-00043,Colombo Pigments & Chemicals (Pvt) Ltd,2026-11-24,1,2026-12-24,SINV-113-1096,2026-11-24,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,167,Unit,1,167,24.7,4124.9,24.7,4124.9
-ACC-PINV-2026-00043,Colombo Pigments & Chemicals (Pvt) Ltd,2026-11-24,1,2026-12-24,SINV-113-7389,2026-11-24,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,110,Unit,1,110,1616.77,177844.7,1616.77,177844.7
-ACC-PINV-2026-00044,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-03,1,2027-01-02,SINV-114-7371,2026-12-03,Creditors - WF,RM-PIG-005,Rubber Pigment Masterbatch,131,Kg,1,131,1397.99,183136.69,1397.99,183136.69
-ACC-PINV-2026-00045,Kandy Packaging & Labels (Pvt) Ltd,2026-12-12,1,2027-01-11,SINV-121-9751,2026-12-12,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,52,Unit,1,52,471.63,24524.76,471.63,24524.76
-ACC-PINV-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-18,1,2027-01-17,SINV-122-7211,2026-12-18,Creditors - WF,RM-MLD-007,Silicone Mold Release Spray,66,Unit,1,66,907.28,59880.48,907.28,59880.48
-ACC-PINV-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-18,1,2027-01-17,SINV-122-6355,2026-12-18,Creditors - WF,RM-STR-003,PVC Slipper Strap,103,Unit,1,103,92.26,9502.78,92.26,9502.78
-ACC-PINV-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-18,1,2027-01-17,SINV-122-7211,2026-12-18,Creditors - WF,RM-LBL-008,Slipper Size Sticker Roll,106,Unit,1,106,461.76,48946.56,461.76,48946.56
-ACC-PINV-2026-00047,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-25,1,2027-01-24,SINV-123-6733,2026-12-25,Creditors - WF,RM-RBR-001,Natural Rubber Sheet,33,Unit,1,33,1732.48,57171.84,1732.48,57171.84
-ACC-PINV-2026-00047,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-25,1,2027-01-24,SINV-123-1659,2026-12-25,Creditors - WF,RM-TAG-009,Slipper Hang Tag,77,Unit,1,77,18.27,1406.79,18.27,1406.79
-ACC-PINV-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-31,1,2027-01-30,SINV-124-4571,2026-12-31,Creditors - WF,RM-STR-003,PVC Slipper Strap,141,Unit,1,141,96.61,13622.01,96.61,13622.01
-ACC-PINV-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-31,1,2027-01-30,SINV-124-7043,2026-12-31,Creditors - WF,RM-RBS-004,Rubber Strap (Y-Shape),139,Unit,1,139,112.19,15594.41,112.19,15594.41
-ACC-PINV-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-12-31,1,2027-01-30,SINV-124-2876,2026-12-31,Creditors - WF,RM-PKG-010,Polybag Slipper Packaging,62,Unit,1,62,25.26,1566.12,25.26,1566.12
+ACC-PINV-2026-00001,Sabaragamuwa Adhesives & Solvents,2026-01-10,1,2026-02-09,SINV-011-7924,2026-01-10,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,107,Unit,1,107,1613.0,172591.0,1613.0,172591.0
+,,,,,,,,RM-STR-003,PVC Slipper Strap,75,Unit,1,75,99.0,7425.0,99.0,7425.0
+ACC-PINV-2026-00002,Colombo Pigments & Chemicals (Pvt) Ltd,2026-01-17,1,2026-02-16,SINV-012-6635,2026-01-17,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,174,Litre,1,174,2148.0,373752.0,2148.0,373752.0
+ACC-PINV-2026-00003,Sabaragamuwa Adhesives & Solvents,2026-01-26,1,2026-02-25,SINV-013-2291,2026-01-26,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,161,Unit,1,161,930.0,149730.0,930.0,149730.0
+ACC-PINV-2026-00004,Sabaragamuwa Adhesives & Solvents,2026-02-02,1,2026-03-04,SINV-014-1750,2026-02-02,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,189,Unit,1,189,1800.0,340200.0,1800.0,340200.0
+ACC-PINV-2026-00005,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-02-10,1,2026-03-12,SINV-021-6977,2026-02-10,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,61,Kg,1,61,1382.0,84302.0,1382.0,84302.0
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,73,Unit,1,73,458.0,33434.0,458.0,33434.0
+ACC-PINV-2026-00006,Sabaragamuwa Adhesives & Solvents,2026-02-19,1,2026-03-21,SINV-022-3677,2026-02-19,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,138,Unit,1,138,94.0,12972.0,94.0,12972.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,183,Unit,1,183,18.0,3294.0,18.0,3294.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),76,Unit,1,76,112.0,8512.0,112.0,8512.0
+ACC-PINV-2026-00007,Ceylon PVC & Rubber Straps Co.,2026-02-24,1,2026-03-26,SINV-023-4456,2026-02-24,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,165,Kg,1,165,1453.0,239745.0,1453.0,239745.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,100,Unit,1,100,1797.0,179700.0,1797.0,179700.0
+ACC-PINV-2026-00008,Biyagama Polymer & EVA Industries,2026-03-04,1,2026-04-03,SINV-024-9830,2026-03-04,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,87,Unit,1,87,97.0,8439.0,97.0,8439.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),129,Unit,1,129,114.0,14706.0,114.0,14706.0
+ACC-PINV-2026-00009,Biyagama Polymer & EVA Industries,2026-03-11,1,2026-04-10,SINV-031-2796,2026-03-11,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,59,Unit,1,59,456.0,26904.0,456.0,26904.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,194,Unit,1,194,1836.0,356184.0,1836.0,356184.0
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,36,Unit,1,36,1631.0,58716.0,1631.0,58716.0
+ACC-PINV-2026-00010,Sabaragamuwa Adhesives & Solvents,2026-03-18,1,2026-04-17,SINV-032-9797,2026-03-18,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,88,Unit,1,88,1900.0,167200.0,1900.0,167200.0
+ACC-PINV-2026-00011,Colombo Pigments & Chemicals (Pvt) Ltd,2026-03-24,1,2026-04-23,SINV-033-1053,2026-03-24,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,87,Unit,1,87,471.0,40977.0,471.0,40977.0
+ACC-PINV-2026-00012,Kandy Packaging & Labels (Pvt) Ltd,2026-04-02,1,2026-05-02,SINV-034-3504,2026-04-02,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,115,Unit,1,115,18.0,2070.0,18.0,2070.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),158,Unit,1,158,115.0,18170.0,115.0,18170.0
+ACC-PINV-2026-00013,Colombo Pigments & Chemicals (Pvt) Ltd,2026-04-10,1,2026-05-10,SINV-041-6947,2026-04-10,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,98,Unit,1,98,1802.0,176596.0,1802.0,176596.0
+ACC-PINV-2026-00014,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-04-19,1,2026-05-19,SINV-042-3103,2026-04-19,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,188,Unit,1,188,449.0,84412.0,449.0,84412.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,160,Unit,1,160,1788.0,286080.0,1788.0,286080.0
+,,,,,,,,RM-STR-003,PVC Slipper Strap,155,Unit,1,155,99.0,15345.0,99.0,15345.0
+ACC-PINV-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,2026-04-24,1,2026-05-24,SINV-043-8177,2026-04-24,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,152,Unit,1,152,945.0,143640.0,945.0,143640.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,83,Litre,1,83,2139.0,177537.0,2139.0,177537.0
+ACC-PINV-2026-00016,Sabaragamuwa Adhesives & Solvents,2026-05-01,1,2026-05-31,SINV-044-2163,2026-05-01,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,181,Unit,1,181,1577.0,285437.0,1577.0,285437.0
+ACC-PINV-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-10,1,2026-06-09,SINV-051-4510,2026-05-10,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),158,Unit,1,158,106.0,16748.0,106.0,16748.0
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,166,Kg,1,166,1411.0,234226.0,1411.0,234226.0
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,82,Unit,1,82,463.0,37966.0,463.0,37966.0
+ACC-PINV-2026-00018,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-17,1,2026-06-16,SINV-052-7735,2026-05-17,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,139,Unit,1,139,985.0,136915.0,985.0,136915.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,33,Litre,1,33,2238.0,73854.0,2238.0,73854.0
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,185,Unit,1,185,24.0,4440.0,24.0,4440.0
+ACC-PINV-2026-00019,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-05-26,1,2026-06-25,SINV-053-4116,2026-05-26,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),157,Unit,1,157,109.0,17113.0,109.0,17113.0
+ACC-PINV-2026-00020,Colombo Pigments & Chemicals (Pvt) Ltd,2026-05-31,1,2026-06-30,SINV-054-8260,2026-05-31,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,160,Unit,1,160,1776.0,284160.0,1776.0,284160.0
+ACC-PINV-2026-00021,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-06-12,1,2026-07-12,SINV-061-7658,2026-06-12,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,144,Unit,1,144,95.0,13680.0,95.0,13680.0
+ACC-PINV-2026-00022,Colombo Pigments & Chemicals (Pvt) Ltd,2026-06-17,1,2026-07-17,SINV-062-5345,2026-06-17,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,136,Unit,1,136,930.0,126480.0,930.0,126480.0
+ACC-PINV-2026-00023,Biyagama Polymer & EVA Industries,2026-06-26,1,2026-07-26,SINV-063-4566,2026-06-26,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,34,Kg,1,34,1411.0,47974.0,1411.0,47974.0
+ACC-PINV-2026-00024,Lanka Natural Rubber & Latex (Pvt) Ltd,2026-07-01,1,2026-07-31,SINV-064-8811,2026-07-01,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,148,Unit,1,148,26.0,3848.0,26.0,3848.0
+ACC-PINV-2026-00025,Sabaragamuwa Adhesives & Solvents,2026-07-10,1,2026-08-09,SINV-071-2122,2026-07-10,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,172,Unit,1,172,91.0,15652.0,91.0,15652.0
+ACC-PINV-2026-00026,Sabaragamuwa Adhesives & Solvents,2026-07-18,1,2026-08-17,SINV-072-1651,2026-07-18,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,178,Unit,1,178,24.0,4272.0,24.0,4272.0
+ACC-PINV-2026-00027,Ceylon PVC & Rubber Straps Co.,2026-07-26,1,2026-08-25,SINV-073-4910,2026-07-26,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,87,Litre,1,87,2177.0,189399.0,2177.0,189399.0
+ACC-PINV-2026-00028,Colombo Pigments & Chemicals (Pvt) Ltd,2026-08-02,1,2026-09-01,SINV-074-8508,2026-08-02,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,179,Unit,1,179,1942.0,347618.0,1942.0,347618.0
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,45,Unit,1,45,1580.0,71100.0,1580.0,71100.0
+ACC-PINV-2026-00029,Biyagama Polymer & EVA Industries,2026-08-12,1,2026-09-11,SINV-081-7054,2026-08-12,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,92,Unit,1,92,1787.0,164404.0,1787.0,164404.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),159,Unit,1,159,112.0,17808.0,112.0,17808.0
+ACC-PINV-2026-00030,Kandy Packaging & Labels (Pvt) Ltd,2026-08-19,1,2026-09-18,SINV-082-5333,2026-08-19,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,49,Kg,1,49,1455.0,71295.0,1455.0,71295.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,161,Unit,1,161,1786.0,287546.0,1786.0,287546.0
+,,,,,,,,RM-STR-003,PVC Slipper Strap,92,Unit,1,92,96.0,8832.0,96.0,8832.0
+ACC-PINV-2026-00031,Kandy Packaging & Labels (Pvt) Ltd,2026-08-25,1,2026-09-24,SINV-083-5114,2026-08-25,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,33,Kg,1,33,1343.0,44319.0,1343.0,44319.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,128,Unit,1,128,19.0,2432.0,19.0,2432.0
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,31,Unit,1,31,428.0,13268.0,428.0,13268.0
+ACC-PINV-2026-00032,Biyagama Polymer & EVA Industries,2026-09-02,1,2026-10-02,SINV-084-1158,2026-09-02,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-LBL-008,Slipper Size Sticker Roll,48,Unit,1,48,431.0,20688.0,431.0,20688.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,196,Unit,1,196,19.0,3724.0,19.0,3724.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,159,Unit,1,159,906.0,144054.0,906.0,144054.0
+ACC-PINV-2026-00033,Colombo Pigments & Chemicals (Pvt) Ltd,2026-09-12,1,2026-10-12,SINV-091-6050,2026-09-12,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,113,Unit,1,113,1716.0,193908.0,1716.0,193908.0
+ACC-PINV-2026-00034,Kandy Packaging & Labels (Pvt) Ltd,2026-09-18,1,2026-10-18,SINV-092-6794,2026-09-18,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,163,Unit,1,163,1921.0,313123.0,1921.0,313123.0
+ACC-PINV-2026-00035,Biyagama Polymer & EVA Industries,2026-09-26,1,2026-10-26,SINV-093-7755,2026-09-26,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,26,Unit,1,26,92.0,2392.0,92.0,2392.0
+ACC-PINV-2026-00036,Ceylon PVC & Rubber Straps Co.,2026-10-02,1,2026-11-01,SINV-094-7267,2026-10-02,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,29,Unit,1,29,1916.0,55564.0,1916.0,55564.0
+ACC-PINV-2026-00037,Ceylon PVC & Rubber Straps Co.,2026-10-10,1,2026-11-09,SINV-101-1387,2026-10-10,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),188,Unit,1,188,107.0,20116.0,107.0,20116.0
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,104,Unit,1,104,24.0,2496.0,24.0,2496.0
+ACC-PINV-2026-00038,Kandy Packaging & Labels (Pvt) Ltd,2026-10-18,1,2026-11-17,SINV-102-1452,2026-10-18,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,49,Unit,1,49,986.0,48314.0,986.0,48314.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,86,Unit,1,86,17.0,1462.0,17.0,1462.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,87,Litre,1,87,2098.0,182526.0,2098.0,182526.0
+ACC-PINV-2026-00039,Kandy Packaging & Labels (Pvt) Ltd,2026-10-25,1,2026-11-24,SINV-103-2894,2026-10-25,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,118,Unit,1,118,988.0,116584.0,988.0,116584.0
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,68,Unit,1,68,18.0,1224.0,18.0,1224.0
+ACC-PINV-2026-00040,Sabaragamuwa Adhesives & Solvents,2026-11-01,1,2026-12-01,SINV-104-2146,2026-11-01,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),190,Unit,1,190,115.0,21850.0,115.0,21850.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,179,Litre,1,179,2159.0,386461.0,2159.0,386461.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,51,Unit,1,51,971.0,49521.0,971.0,49521.0
+ACC-PINV-2026-00041,Kandy Packaging & Labels (Pvt) Ltd,2026-11-12,1,2026-12-12,SINV-111-5844,2026-11-12,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,161,Litre,1,161,2118.0,340998.0,2118.0,340998.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,127,Unit,1,127,966.0,122682.0,966.0,122682.0
+ACC-PINV-2026-00042,Sabaragamuwa Adhesives & Solvents,2026-11-19,1,2026-12-19,SINV-112-5978,2026-11-19,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,93,Kg,1,93,1359.0,126387.0,1359.0,126387.0
+,,,,,,,,RM-MLD-007,Silicone Mold Release Spray,168,Unit,1,168,960.0,161280.0,960.0,161280.0
+,,,,,,,,RM-RBR-001,Natural Rubber Sheet,102,Unit,1,102,1644.0,167688.0,1644.0,167688.0
+ACC-PINV-2026-00043,Sabaragamuwa Adhesives & Solvents,2026-11-26,1,2026-12-26,SINV-113-5649,2026-11-26,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,151,Unit,1,151,97.0,14647.0,97.0,14647.0
+,,,,,,,,RM-EVA-002,EVA Foam Sheet 12mm,178,Unit,1,178,1820.0,323960.0,1820.0,323960.0
+ACC-PINV-2026-00044,Biyagama Polymer & EVA Industries,2026-12-03,1,2027-01-02,SINV-114-1400,2026-12-03,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-STR-003,PVC Slipper Strap,31,Unit,1,31,93.0,2883.0,93.0,2883.0
+ACC-PINV-2026-00045,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-12,1,2027-01-11,SINV-121-7291,2026-12-12,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,146,Unit,1,146,25.0,3650.0,25.0,3650.0
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),57,Unit,1,57,112.0,6384.0,112.0,6384.0
+ACC-PINV-2026-00046,Biyagama Polymer & EVA Industries,2026-12-17,1,2027-01-16,SINV-122-8611,2026-12-17,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,32,Unit,1,32,18.0,576.0,18.0,576.0
+ACC-PINV-2026-00047,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-25,1,2027-01-24,SINV-123-8251,2026-12-25,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-TAG-009,Slipper Hang Tag,176,Unit,1,176,19.0,3344.0,19.0,3344.0
+,,,,,,,,RM-PKG-010,Polybag Slipper Packaging,149,Unit,1,149,25.0,3725.0,25.0,3725.0
+,,,,,,,,RM-ADH-006,Rubber Contact Adhesive,160,Litre,1,160,2188.0,350080.0,2188.0,350080.0
+ACC-PINV-2026-00048,Colombo Pigments & Chemicals (Pvt) Ltd,2026-12-31,1,2027-01-30,SINV-124-9540,2026-12-31,Creditors - WF,,,,,,,,,,
+,,,,,,,,RM-RBS-004,Rubber Strap (Y-Shape),144,Unit,1,144,111.0,15984.0,111.0,15984.0
+,,,,,,,,RM-PIG-005,Rubber Pigment Masterbatch,90,Kg,1,90,1392.0,125280.0,1392.0,125280.0

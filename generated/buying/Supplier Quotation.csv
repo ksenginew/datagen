@@ -1,99 +1,135 @@
 ID,Supplier,Company,Status,Date,Currency,Exchange Rate,Item Code (Items),Quantity (Items),Stock UOM (Items),UOM (Items),UOM Conversion Factor (Items),Rate (Company Currency) (Items),Amount (Company Currency) (Items),Ordered Qty (Items)
-PUR-SQTN-2026-00001,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-03,LKR,1,RM-RBR-001,198,Unit,Unit,1,1637.23,324171.54,198
-PUR-SQTN-2026-00001,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-03,LKR,1,RM-STR-003,59,Unit,Unit,1,92.3,5445.7,59
-PUR-SQTN-2026-00002,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-10,LKR,1,RM-ADH-006,31,Litre,Litre,1,2250.54,69766.74,31
-PUR-SQTN-2026-00002,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-10,LKR,1,RM-PIG-005,51,Kg,Kg,1,1466.24,74778.24,51
-PUR-SQTN-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,RM-ADH-006,31,Litre,Litre,1,2235.48,69299.88,31
-PUR-SQTN-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,RM-RBS-004,40,Unit,Unit,1,113.91,4556.4,40
-PUR-SQTN-2026-00003,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,RM-EVA-002,117,Unit,Unit,1,1808.93,211644.81,117
-PUR-SQTN-2026-00004,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-25,LKR,1,RM-PIG-005,156,Kg,Kg,1,1432.08,223404.48,156
-PUR-SQTN-2026-00004,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-25,LKR,1,RM-EVA-002,138,Unit,Unit,1,1827.7,252222.6,138
-PUR-SQTN-2026-00004,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-25,LKR,1,RM-STR-003,195,Unit,Unit,1,93.33,18199.35,195
-PUR-SQTN-2026-00005,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-03,LKR,1,RM-EVA-002,165,Unit,Unit,1,1919.63,316738.95,165
-PUR-SQTN-2026-00005,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-03,LKR,1,RM-RBS-004,74,Unit,Unit,1,111.71,8266.54,74
-PUR-SQTN-2026-00006,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-11,LKR,1,RM-RBS-004,163,Unit,Unit,1,110.43,18000.09,163
-PUR-SQTN-2026-00007,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-18,LKR,1,RM-TAG-009,146,Unit,Unit,1,17.26,2519.96,146
-PUR-SQTN-2026-00008,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-24,LKR,1,RM-PKG-010,118,Unit,Unit,1,24.7,2914.6,118
-PUR-SQTN-2026-00008,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-24,LKR,1,RM-EVA-002,155,Unit,Unit,1,1804.01,279621.55,155
-PUR-SQTN-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-05,LKR,1,RM-PIG-005,95,Kg,Kg,1,1390.87,132132.65,95
-PUR-SQTN-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-05,LKR,1,RM-ADH-006,20,Litre,Litre,1,2299.84,45996.8,20
-PUR-SQTN-2026-00009,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-05,LKR,1,RM-EVA-002,148,Unit,Unit,1,1898.46,280972.08,148
-PUR-SQTN-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-12,LKR,1,RM-PKG-010,115,Unit,Unit,1,25.66,2950.9,115
-PUR-SQTN-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-12,LKR,1,RM-RBS-004,155,Unit,Unit,1,114.6,17763.0,155
-PUR-SQTN-2026-00010,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-12,LKR,1,RM-STR-003,145,Unit,Unit,1,90.44,13113.8,145
-PUR-SQTN-2026-00011,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,RM-EVA-002,37,Unit,Unit,1,1938.43,71721.91,37
-PUR-SQTN-2026-00011,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,RM-PKG-010,52,Unit,Unit,1,24.07,1251.64,52
-PUR-SQTN-2026-00011,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,RM-LBL-008,160,Unit,Unit,1,434.93,69588.8,160
-PUR-SQTN-2026-00012,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-25,LKR,1,RM-RBS-004,191,Unit,Unit,1,111.65,21325.15,191
-PUR-SQTN-2026-00012,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-25,LKR,1,RM-PIG-005,152,Kg,Kg,1,1393.21,211767.92,152
-PUR-SQTN-2026-00012,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-25,LKR,1,RM-MLD-007,77,Unit,Unit,1,908.58,69960.66,77
-PUR-SQTN-2026-00013,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-05,LKR,1,RM-RBR-001,38,Unit,Unit,1,1684.29,64003.02,38
-PUR-SQTN-2026-00014,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-10,LKR,1,RM-TAG-009,80,Unit,Unit,1,17.6,1408.0,80
-PUR-SQTN-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-19,LKR,1,RM-PKG-010,141,Unit,Unit,1,25.77,3633.57,141
-PUR-SQTN-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-19,LKR,1,RM-LBL-008,44,Unit,Unit,1,431.86,19001.84,44
-PUR-SQTN-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-19,LKR,1,RM-RBS-004,110,Unit,Unit,1,109.16,12007.6,110
-PUR-SQTN-2026-00016,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-24,LKR,1,RM-ADH-006,83,Litre,Litre,1,2132.15,176968.45,83
-PUR-SQTN-2026-00016,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-24,LKR,1,RM-EVA-002,134,Unit,Unit,1,1783.43,238979.62,134
-PUR-SQTN-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-04,LKR,1,RM-TAG-009,32,Unit,Unit,1,18.27,584.64,32
-PUR-SQTN-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-04,LKR,1,RM-EVA-002,23,Unit,Unit,1,1936.76,44545.48,23
-PUR-SQTN-2026-00018,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-11,LKR,1,RM-MLD-007,35,Unit,Unit,1,918.14,32134.9,35
-PUR-SQTN-2026-00019,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-18,LKR,1,RM-TAG-009,59,Unit,Unit,1,17.44,1028.96,59
-PUR-SQTN-2026-00019,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-18,LKR,1,RM-LBL-008,34,Unit,Unit,1,453.56,15421.04,34
-PUR-SQTN-2026-00020,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-26,LKR,1,RM-PKG-010,142,Unit,Unit,1,25.01,3551.42,142
-PUR-SQTN-2026-00021,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-03,LKR,1,RM-PKG-010,37,Unit,Unit,1,25.44,941.28,37
-PUR-SQTN-2026-00022,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,RM-RBR-001,188,Unit,Unit,1,1663.81,312796.28,188
-PUR-SQTN-2026-00022,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,RM-EVA-002,100,Unit,Unit,1,1930.42,193042.0,100
-PUR-SQTN-2026-00022,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,RM-MLD-007,191,Unit,Unit,1,970.54,185373.14,191
-PUR-SQTN-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-18,LKR,1,RM-PIG-005,38,Kg,Kg,1,1331.3,50589.4,38
-PUR-SQTN-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-18,LKR,1,RM-LBL-008,38,Unit,Unit,1,451.69,17164.22,38
-PUR-SQTN-2026-00023,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-18,LKR,1,RM-ADH-006,87,Litre,Litre,1,2119.14,184365.18,87
-PUR-SQTN-2026-00024,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-24,LKR,1,RM-LBL-008,159,Unit,Unit,1,459.16,73006.44,159
-PUR-SQTN-2026-00025,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-05,LKR,1,RM-STR-003,87,Unit,Unit,1,91.35,7947.45,87
-PUR-SQTN-2026-00026,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-12,LKR,1,RM-PKG-010,107,Unit,Unit,1,24.26,2595.82,107
-PUR-SQTN-2026-00026,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-12,LKR,1,RM-RBS-004,149,Unit,Unit,1,109.87,16370.63,149
-PUR-SQTN-2026-00027,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-19,LKR,1,RM-RBR-001,105,Unit,Unit,1,1694.73,177946.65,105
-PUR-SQTN-2026-00028,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,RM-MLD-007,48,Unit,Unit,1,909.65,43663.2,48
-PUR-SQTN-2026-00028,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,RM-TAG-009,159,Unit,Unit,1,17.16,2728.44,159
-PUR-SQTN-2026-00028,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,RM-RBR-001,169,Unit,Unit,1,1658.67,280315.23,169
-PUR-SQTN-2026-00029,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-03,LKR,1,RM-ADH-006,73,Litre,Litre,1,2240.05,163523.65,73
-PUR-SQTN-2026-00030,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,RM-STR-003,65,Unit,Unit,1,98.62,6410.3,65
-PUR-SQTN-2026-00030,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,RM-RBS-004,65,Unit,Unit,1,112.6,7319.0,65
-PUR-SQTN-2026-00030,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,RM-PKG-010,125,Unit,Unit,1,25.76,3220.0,125
-PUR-SQTN-2026-00031,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-17,LKR,1,RM-LBL-008,76,Unit,Unit,1,436.48,33172.48,76
-PUR-SQTN-2026-00032,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-25,LKR,1,RM-RBS-004,122,Unit,Unit,1,108.11,13189.42,122
-PUR-SQTN-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-04,LKR,1,RM-ADH-006,86,Litre,Litre,1,2129.28,183118.08,86
-PUR-SQTN-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-04,LKR,1,RM-RBR-001,29,Unit,Unit,1,1585.39,45976.31,29
-PUR-SQTN-2026-00033,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-04,LKR,1,RM-EVA-002,108,Unit,Unit,1,1892.28,204366.24,108
-PUR-SQTN-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-12,LKR,1,RM-RBS-004,131,Unit,Unit,1,104.52,13692.12,131
-PUR-SQTN-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-12,LKR,1,RM-PIG-005,195,Kg,Kg,1,1430.72,278990.4,195
-PUR-SQTN-2026-00034,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-12,LKR,1,RM-RBR-001,113,Unit,Unit,1,1638.66,185168.58,113
-PUR-SQTN-2026-00035,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-18,LKR,1,RM-TAG-009,190,Unit,Unit,1,17.84,3389.6,190
-PUR-SQTN-2026-00035,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-18,LKR,1,RM-PIG-005,198,Kg,Kg,1,1371.39,271535.22,198
-PUR-SQTN-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,RM-STR-003,160,Unit,Unit,1,98.17,15707.2,160
-PUR-SQTN-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,RM-PIG-005,93,Kg,Kg,1,1359.43,126426.99,93
-PUR-SQTN-2026-00036,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,RM-MLD-007,139,Unit,Unit,1,944.47,131281.33,139
-PUR-SQTN-2026-00037,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-04,LKR,1,RM-PIG-005,151,Kg,Kg,1,1422.94,214863.94,151
-PUR-SQTN-2026-00038,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-10,LKR,1,RM-STR-003,26,Unit,Unit,1,90.69,2357.94,26
-PUR-SQTN-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-17,LKR,1,RM-PKG-010,146,Unit,Unit,1,24.75,3613.5,146
-PUR-SQTN-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-17,LKR,1,RM-RBS-004,187,Unit,Unit,1,112.06,20955.22,187
-PUR-SQTN-2026-00039,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-17,LKR,1,RM-MLD-007,128,Unit,Unit,1,923.29,118181.12,128
-PUR-SQTN-2026-00040,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-24,LKR,1,RM-STR-003,190,Unit,Unit,1,95.3,18107.0,190
-PUR-SQTN-2026-00040,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-24,LKR,1,RM-LBL-008,133,Unit,Unit,1,455.07,60524.31,133
-PUR-SQTN-2026-00041,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,RM-LBL-008,83,Unit,Unit,1,465.29,38619.07,83
-PUR-SQTN-2026-00041,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,RM-PKG-010,153,Unit,Unit,1,24.96,3818.88,153
-PUR-SQTN-2026-00041,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,RM-PIG-005,90,Kg,Kg,1,1391.58,125242.2,90
-PUR-SQTN-2026-00042,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-11,LKR,1,RM-EVA-002,79,Unit,Unit,1,1828.36,144440.44,79
-PUR-SQTN-2026-00042,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-11,LKR,1,RM-STR-003,200,Unit,Unit,1,92.28,18456.0,200
-PUR-SQTN-2026-00042,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-11,LKR,1,RM-TAG-009,124,Unit,Unit,1,17.7,2194.8,124
-PUR-SQTN-2026-00043,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-17,LKR,1,RM-PKG-010,167,Unit,Unit,1,24.7,4124.9,167
-PUR-SQTN-2026-00043,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-17,LKR,1,RM-RBR-001,110,Unit,Unit,1,1616.77,177844.7,110
-PUR-SQTN-2026-00044,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-26,LKR,1,RM-PIG-005,131,Kg,Kg,1,1397.99,183136.69,131
-PUR-SQTN-2026-00045,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-05,LKR,1,RM-LBL-008,52,Unit,Unit,1,471.63,24524.76,52
-PUR-SQTN-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-11,LKR,1,RM-MLD-007,66,Unit,Unit,1,907.28,59880.48,66
-PUR-SQTN-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-11,LKR,1,RM-STR-003,103,Unit,Unit,1,92.26,9502.78,103
-PUR-SQTN-2026-00046,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-11,LKR,1,RM-LBL-008,106,Unit,Unit,1,461.76,48946.56,106
-PUR-SQTN-2026-00047,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-18,LKR,1,RM-RBR-001,33,Unit,Unit,1,1732.48,57171.84,33
-PUR-SQTN-2026-00047,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-18,LKR,1,RM-TAG-009,77,Unit,Unit,1,18.27,1406.79,77
-PUR-SQTN-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-24,LKR,1,RM-STR-003,141,Unit,Unit,1,96.61,13622.01,141
-PUR-SQTN-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-24,LKR,1,RM-RBS-004,139,Unit,Unit,1,112.19,15594.41,139
-PUR-SQTN-2026-00048,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-24,LKR,1,RM-PKG-010,62,Unit,Unit,1,25.26,1566.12,62
+PUR-SQTN-2026-00001,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-03,LKR,1,,,,,,,,
+,,,,,,,RM-RBR-001,107,Unit,Unit,1,1613.0,172591.0,107
+,,,,,,,RM-STR-003,75,Unit,Unit,1,99.0,7425.0,75
+PUR-SQTN-2026-00002,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-10,LKR,1,,,,,,,,
+,,,,,,,RM-ADH-006,174,Litre,Litre,1,2148.0,373752.0,174
+PUR-SQTN-2026-00003,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,,,,,,,,
+,,,,,,,RM-MLD-007,161,Unit,Unit,1,930.0,149730.0,161
+PUR-SQTN-2026-00004,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-26,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,189,Unit,Unit,1,1800.0,340200.0,189
+PUR-SQTN-2026-00005,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-03,LKR,1,,,,,,,,
+,,,,,,,RM-PIG-005,61,Kg,Kg,1,1382.0,84302.0,61
+,,,,,,,RM-LBL-008,73,Unit,Unit,1,458.0,33434.0,73
+PUR-SQTN-2026-00006,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-12,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,138,Unit,Unit,1,94.0,12972.0,138
+,,,,,,,RM-TAG-009,183,Unit,Unit,1,18.0,3294.0,183
+,,,,,,,RM-RBS-004,76,Unit,Unit,1,112.0,8512.0,76
+PUR-SQTN-2026-00007,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-17,LKR,1,,,,,,,,
+,,,,,,,RM-PIG-005,165,Kg,Kg,1,1453.0,239745.0,165
+,,,,,,,RM-EVA-002,100,Unit,Unit,1,1797.0,179700.0,100
+PUR-SQTN-2026-00008,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-25,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,87,Unit,Unit,1,97.0,8439.0,87
+,,,,,,,RM-RBS-004,129,Unit,Unit,1,114.0,14706.0,129
+PUR-SQTN-2026-00009,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-04,LKR,1,,,,,,,,
+,,,,,,,RM-LBL-008,59,Unit,Unit,1,456.0,26904.0,59
+,,,,,,,RM-EVA-002,194,Unit,Unit,1,1836.0,356184.0,194
+,,,,,,,RM-RBR-001,36,Unit,Unit,1,1631.0,58716.0,36
+PUR-SQTN-2026-00010,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-11,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,88,Unit,Unit,1,1900.0,167200.0,88
+PUR-SQTN-2026-00011,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,,,,,,,,
+,,,,,,,RM-LBL-008,87,Unit,Unit,1,471.0,40977.0,87
+PUR-SQTN-2026-00012,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-26,LKR,1,,,,,,,,
+,,,,,,,RM-TAG-009,115,Unit,Unit,1,18.0,2070.0,115
+,,,,,,,RM-RBS-004,158,Unit,Unit,1,115.0,18170.0,158
+PUR-SQTN-2026-00013,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-03,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,98,Unit,Unit,1,1802.0,176596.0,98
+PUR-SQTN-2026-00014,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-12,LKR,1,,,,,,,,
+,,,,,,,RM-LBL-008,188,Unit,Unit,1,449.0,84412.0,188
+,,,,,,,RM-EVA-002,160,Unit,Unit,1,1788.0,286080.0,160
+,,,,,,,RM-STR-003,155,Unit,Unit,1,99.0,15345.0,155
+PUR-SQTN-2026-00015,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-17,LKR,1,,,,,,,,
+,,,,,,,RM-MLD-007,152,Unit,Unit,1,945.0,143640.0,152
+,,,,,,,RM-ADH-006,83,Litre,Litre,1,2139.0,177537.0,83
+PUR-SQTN-2026-00016,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-24,LKR,1,,,,,,,,
+,,,,,,,RM-RBR-001,181,Unit,Unit,1,1577.0,285437.0,181
+PUR-SQTN-2026-00017,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-03,LKR,1,,,,,,,,
+,,,,,,,RM-RBS-004,158,Unit,Unit,1,106.0,16748.0,158
+,,,,,,,RM-PIG-005,166,Kg,Kg,1,1411.0,234226.0,166
+,,,,,,,RM-LBL-008,82,Unit,Unit,1,463.0,37966.0,82
+PUR-SQTN-2026-00018,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-10,LKR,1,,,,,,,,
+,,,,,,,RM-MLD-007,139,Unit,Unit,1,985.0,136915.0,139
+,,,,,,,RM-ADH-006,33,Litre,Litre,1,2238.0,73854.0,33
+,,,,,,,RM-PKG-010,185,Unit,Unit,1,24.0,4440.0,185
+PUR-SQTN-2026-00019,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-19,LKR,1,,,,,,,,
+,,,,,,,RM-RBS-004,157,Unit,Unit,1,109.0,17113.0,157
+PUR-SQTN-2026-00020,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-24,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,160,Unit,Unit,1,1776.0,284160.0,160
+PUR-SQTN-2026-00021,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-05,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,144,Unit,Unit,1,95.0,13680.0,144
+PUR-SQTN-2026-00022,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,,,,,,,,
+,,,,,,,RM-MLD-007,136,Unit,Unit,1,930.0,126480.0,136
+PUR-SQTN-2026-00023,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-19,LKR,1,,,,,,,,
+,,,,,,,RM-PIG-005,34,Kg,Kg,1,1411.0,47974.0,34
+PUR-SQTN-2026-00024,Lanka Natural Rubber & Latex (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-24,LKR,1,,,,,,,,
+,,,,,,,RM-PKG-010,148,Unit,Unit,1,26.0,3848.0,148
+PUR-SQTN-2026-00025,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-03,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,172,Unit,Unit,1,91.0,15652.0,172
+PUR-SQTN-2026-00026,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-11,LKR,1,,,,,,,,
+,,,,,,,RM-PKG-010,178,Unit,Unit,1,24.0,4272.0,178
+PUR-SQTN-2026-00027,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-19,LKR,1,,,,,,,,
+,,,,,,,RM-ADH-006,87,Litre,Litre,1,2177.0,189399.0,87
+PUR-SQTN-2026-00028,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,179,Unit,Unit,1,1942.0,347618.0,179
+,,,,,,,RM-RBR-001,45,Unit,Unit,1,1580.0,71100.0,45
+PUR-SQTN-2026-00029,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-05,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,92,Unit,Unit,1,1787.0,164404.0,92
+,,,,,,,RM-RBS-004,159,Unit,Unit,1,112.0,17808.0,159
+PUR-SQTN-2026-00030,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,,,,,,,,
+,,,,,,,RM-PIG-005,49,Kg,Kg,1,1455.0,71295.0,49
+,,,,,,,RM-EVA-002,161,Unit,Unit,1,1786.0,287546.0,161
+,,,,,,,RM-STR-003,92,Unit,Unit,1,96.0,8832.0,92
+PUR-SQTN-2026-00031,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-18,LKR,1,,,,,,,,
+,,,,,,,RM-PIG-005,33,Kg,Kg,1,1343.0,44319.0,33
+,,,,,,,RM-TAG-009,128,Unit,Unit,1,19.0,2432.0,128
+,,,,,,,RM-LBL-008,31,Unit,Unit,1,428.0,13268.0,31
+PUR-SQTN-2026-00032,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-26,LKR,1,,,,,,,,
+,,,,,,,RM-LBL-008,48,Unit,Unit,1,431.0,20688.0,48
+,,,,,,,RM-TAG-009,196,Unit,Unit,1,19.0,3724.0,196
+,,,,,,,RM-MLD-007,159,Unit,Unit,1,906.0,144054.0,159
+PUR-SQTN-2026-00033,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-05,LKR,1,,,,,,,,
+,,,,,,,RM-RBR-001,113,Unit,Unit,1,1716.0,193908.0,113
+PUR-SQTN-2026-00034,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-11,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,163,Unit,Unit,1,1921.0,313123.0,163
+PUR-SQTN-2026-00035,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-19,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,26,Unit,Unit,1,92.0,2392.0,26
+PUR-SQTN-2026-00036,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,,,,,,,,
+,,,,,,,RM-EVA-002,29,Unit,Unit,1,1916.0,55564.0,29
+PUR-SQTN-2026-00037,Ceylon PVC & Rubber Straps Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-03,LKR,1,,,,,,,,
+,,,,,,,RM-RBS-004,188,Unit,Unit,1,107.0,20116.0,188
+,,,,,,,RM-PKG-010,104,Unit,Unit,1,24.0,2496.0,104
+PUR-SQTN-2026-00038,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-11,LKR,1,,,,,,,,
+,,,,,,,RM-MLD-007,49,Unit,Unit,1,986.0,48314.0,49
+,,,,,,,RM-TAG-009,86,Unit,Unit,1,17.0,1462.0,86
+,,,,,,,RM-ADH-006,87,Litre,Litre,1,2098.0,182526.0,87
+PUR-SQTN-2026-00039,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-18,LKR,1,,,,,,,,
+,,,,,,,RM-MLD-007,118,Unit,Unit,1,988.0,116584.0,118
+,,,,,,,RM-TAG-009,68,Unit,Unit,1,18.0,1224.0,68
+PUR-SQTN-2026-00040,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-25,LKR,1,,,,,,,,
+,,,,,,,RM-RBS-004,190,Unit,Unit,1,115.0,21850.0,190
+,,,,,,,RM-ADH-006,179,Litre,Litre,1,2159.0,386461.0,179
+,,,,,,,RM-MLD-007,51,Unit,Unit,1,971.0,49521.0,51
+PUR-SQTN-2026-00041,Kandy Packaging & Labels (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,,,,,,,,
+,,,,,,,RM-ADH-006,161,Litre,Litre,1,2118.0,340998.0,161
+,,,,,,,RM-MLD-007,127,Unit,Unit,1,966.0,122682.0,127
+PUR-SQTN-2026-00042,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-12,LKR,1,,,,,,,,
+,,,,,,,RM-PIG-005,93,Kg,Kg,1,1359.0,126387.0,93
+,,,,,,,RM-MLD-007,168,Unit,Unit,1,960.0,161280.0,168
+,,,,,,,RM-RBR-001,102,Unit,Unit,1,1644.0,167688.0,102
+PUR-SQTN-2026-00043,Sabaragamuwa Adhesives & Solvents,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-19,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,151,Unit,Unit,1,97.0,14647.0,151
+,,,,,,,RM-EVA-002,178,Unit,Unit,1,1820.0,323960.0,178
+PUR-SQTN-2026-00044,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-26,LKR,1,,,,,,,,
+,,,,,,,RM-STR-003,31,Unit,Unit,1,93.0,2883.0,31
+PUR-SQTN-2026-00045,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-05,LKR,1,,,,,,,,
+,,,,,,,RM-PKG-010,146,Unit,Unit,1,25.0,3650.0,146
+,,,,,,,RM-RBS-004,57,Unit,Unit,1,112.0,6384.0,57
+PUR-SQTN-2026-00046,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-10,LKR,1,,,,,,,,
+,,,,,,,RM-TAG-009,32,Unit,Unit,1,18.0,576.0,32
+PUR-SQTN-2026-00047,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-18,LKR,1,,,,,,,,
+,,,,,,,RM-TAG-009,176,Unit,Unit,1,19.0,3344.0,176
+,,,,,,,RM-PKG-010,149,Unit,Unit,1,25.0,3725.0,149
+,,,,,,,RM-ADH-006,160,Litre,Litre,1,2188.0,350080.0,160
+PUR-SQTN-2026-00048,Colombo Pigments & Chemicals (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-26,LKR,1,,,,,,,,
+,,,,,,,RM-RBS-004,144,Unit,Unit,1,111.0,15984.0,144
+,,,,,,,RM-PIG-005,90,Kg,Kg,1,1392.0,125280.0,90

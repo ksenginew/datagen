@@ -22,7 +22,7 @@ def read_headers(file_path):
 def write_dict(file_path, data, fieldnames):
     os.makedirs(os.path.dirname(file_path), exist_ok=True)
     with open(file_path, "w", newline="", encoding="utf-8") as csvfile:
-        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+        writer = csv.DictWriter(csvfile, fieldnames=fieldnames, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(data)
 
@@ -232,7 +232,8 @@ def generate_selling_items(item_groups, uoms, min_size, max_size):
             if color:
                 template_colors[template_code].add(color)
 
-            name_parts = [category, item_id, color, f"Size {size_val}" if size_val else ""]
+            name_parts = [category, item_id, color,
+                          f"Size {size_val}" if size_val else ""]
             name = " ".join(p for p in name_parts if p)
             desc_parts = [name]
             if style:
@@ -393,7 +394,8 @@ def generate_suppliers(company_name):
     ]
 
     first_names = ["Kasun", "Nimal", "Saman", "Ruwan", "Chaminda", "Dilshan"]
-    last_names = ["Perera", "Silva", "Fernando", "Jayawardena", "Bandara", "Rajapaksa"]
+    last_names = ["Perera", "Silva", "Fernando",
+                  "Jayawardena", "Bandara", "Rajapaksa"]
     streets = [
         "120 Galle Road",
         "45 Kandy Road",
@@ -487,22 +489,49 @@ def generate_buying_transactions(company_name, abbr, suppliers, items):
             pi_idx += 1
             pe_idx += 1
 
+            sinv_no = f"SINV-{month:02d}{cycle + 1}-{random.randint(1000, 9999)}"
             total_amount = 0.0
+
+            quotations.append({
+                "ID": sq_series,
+                "Supplier": supplier,
+                "Company": company_name,
+                "Status": "Ordered",
+                "Date": sq_date.isoformat(),
+                "Currency": "LKR",
+                "Exchange Rate": 1
+            })
+
+            orders.append({
+                "ID": po_series,
+                "Supplier": supplier,
+                "Date": po_date.isoformat(),
+                "Required By": req_date.isoformat(),
+                "Company": company_name,
+                "Currency": "LKR",
+                "Exchange Rate": 1,
+                "Status": "Completed"
+            })
+
+            invoices.append({
+                "ID": pi_series,
+                "Supplier": supplier,
+                "Posting Date": pi_date.isoformat(),
+                "Edit Posting Date and Time": 1,
+                "Due Date": due_date.isoformat(),
+                "Supplier Invoice No": sinv_no,
+                "Supplier Invoice Date": pi_date.isoformat(),
+                "Credit To": f"Creditors - {abbr}",
+            })
+
             for item in selected_items:
                 qty = random.randint(20, 200)
                 base_rate = float(item["Valuation Rate"])
-                rate = round(base_rate * random.uniform(0.95, 1.05), 2)
-                amount = round(qty * rate, 2)
+                rate = float(round(base_rate * random.uniform(0.95, 1.05)))
+                amount = float(round(qty * rate, 2))
                 total_amount += amount
 
                 quotations.append({
-                    "ID": sq_series,
-                    "Supplier": supplier,
-                    "Company": company_name,
-                    "Status": "Ordered",
-                    "Date": sq_date.isoformat(),
-                    "Currency": "LKR",
-                    "Exchange Rate": 1,
                     "Item Code (Items)": item["Item Code"],
                     "Quantity (Items)": qty,
                     "Stock UOM (Items)": item["Default Unit of Measure"],
@@ -514,14 +543,6 @@ def generate_buying_transactions(company_name, abbr, suppliers, items):
                 })
 
                 orders.append({
-                    "ID": po_series,
-                    "Supplier": supplier,
-                    "Date": po_date.isoformat(),
-                    "Required By": req_date.isoformat(),
-                    "Company": company_name,
-                    "Currency": "LKR",
-                    "Exchange Rate": 1,
-                    "Status": "Completed",
                     "Item Code (Items)": item["Item Code"],
                     "Item Name (Items)": item["Item Name"],
                     "Required By (Items)": req_date.isoformat(),
@@ -535,14 +556,6 @@ def generate_buying_transactions(company_name, abbr, suppliers, items):
                 })
 
                 invoices.append({
-                    "ID": pi_series,
-                    "Supplier": supplier,
-                    "Posting Date": pi_date.isoformat(),
-                    "Edit Posting Date and Time": 1,
-                    "Due Date": due_date.isoformat(),
-                    "Supplier Invoice No": f"SINV-{month:02d}{cycle + 1}-{random.randint(1000, 9999)}",
-                    "Supplier Invoice Date": pi_date.isoformat(),
-                    "Credit To": f"Creditors - {abbr}",
                     "Item (Items)": item["Item Code"],
                     "Item Name (Items)": item["Item Name"],
                     "Accepted Qty (Items)": qty,
@@ -555,7 +568,7 @@ def generate_buying_transactions(company_name, abbr, suppliers, items):
                     "Amount (Company Currency) (Items)": amount,
                 })
 
-            total_amount = round(total_amount, 2)
+            total_amount = round(total_amount, 2) + 2
             mode = random.choice(modes_of_payment)
             paid_from = f"Cash - {abbr}" if mode == "Cash" else f"Bank - {abbr}"
             payments.append({
@@ -578,8 +591,26 @@ def generate_buying_transactions(company_name, abbr, suppliers, items):
                 "Received Amount": total_amount,
                 "Target Exchange Rate": 1,
                 "Received Amount (Company Currency)": total_amount,
+                "Paid From Account Type": "Cash" if mode == "Cash" else "Bank",
+                "Paid To Account Type": "Payable",
+                "Paid Amount After Tax": total_amount,
+                "Paid Amount After Tax (Company Currency)": total_amount,
+                "Received Amount After Tax": total_amount,
+                "Received Amount After Tax (Company Currency)": total_amount,
+                "Total Allocated Amount": total_amount,
+                "Total Allocated Amount (Company Currency)": total_amount,
+                "Unallocated Amount": 0.0,
+                "Difference Amount (Company Currency)": 0.0,
                 "Type (Payment References)": "Purchase Invoice",
                 "Name (Payment References)": pi_series,
+                "Due Date (Payment References)": due_date.isoformat(),
+                "Supplier Invoice No (Payment References)": sinv_no,
+                "Grand Total (Payment References)": total_amount,
+                "Outstanding (Payment References)": total_amount,
+                "Allocated (Payment References)": total_amount,
+                "Exchange Rate (Payment References)": 1.0,
+                "Exchange Gain/Loss (Payment References)": 0.0,
+                "Account (Payment References)": f"Creditors - {abbr}",
             })
 
     return quotations, orders, invoices, payments
@@ -597,7 +628,8 @@ def main():
 
     item_attributes, min_size, max_size = generate_item_attributes()
     items = generate_purchase_items(item_groups, uoms)
-    selling_items = generate_selling_items(item_groups, uoms, min_size, max_size)
+    selling_items = generate_selling_items(
+        item_groups, uoms, min_size, max_size)
     suppliers = generate_suppliers(company["Company"])
     quotations, orders, invoices, payments = generate_buying_transactions(
         company["Company"], company["Abbr"], suppliers, items
